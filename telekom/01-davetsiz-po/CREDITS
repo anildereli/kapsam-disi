@@ -1,0 +1,12 @@
+Sprint Portalı · Davetsiz PO (yeni kurallar) — asset sources & licenses
+
+Music        Original score, synthesized in code (music/score.py, numpy). No samples.
+Sound FX     Synthesized in code (mix.py + Lemo-Opuscar core/audio/sfx.py). No samples.
+Voices       Microsoft Edge neural text-to-speech via the edge-tts client: tr-TR-EmelNeural (Mira, Ayşe), tr-TR-AhmetNeural (Kerem, Hikmet).
+             Use of the generated speech is subject to Microsoft's terms for this service — check them before commercial use.
+Fonts        Baloo 2 (Ek Type), Paytone One (Vernon Adams), VT323 (Peter Hull) — Google Fonts, SIL Open Font License 1.1.
+             Files in fonts/ are the unmodified latin + latin-ext subsets served by fonts.gstatic.com.
+Artwork      All characters, creatures, props and backgrounds drawn procedurally in code (toon.js / chars.js / cast2.js / mira.js / worlds.js).
+Code         Drawing engine, instruments and foley adapted from the Lemo-Opuscar "Sci-Fi Sitcom Toon" demo code (MIT License; notice in LICENSE-code-MIT.txt, applies to the adapted source files only, not to the film).
+Story        Original. The characters (Mira, Selin, Kerem, Orkun, Ayşe, Ahmet, Hikmet), the team name "Kapsam Dışı Agile" and the companies "telekom şirketi", "yazılım şirketi" and "Z" are fictional and original; no characters, names, catchphrases or logos
+             from any existing show are used.

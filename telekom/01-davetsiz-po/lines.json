@@ -1,0 +1,106 @@
+[
+ {
+  "id": "m1",
+  "who": "MİRA",
+  "text": "Günaydın! Daily başlıyor: 15 dakika, kısa ve net.",
+  "say": "Günaydın, Deyli başlıyor, on beş dakika, kısa ve net.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "d1",
+  "who": "YAZILIMCI",
+  "text": "Müşteri 360 servisi bitti. Engel yok.",
+  "say": "Müşteri üç yüz altmış servisi bitti, engel yok.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "pitch": "-6Hz"
+ },
+ {
+  "id": "s1",
+  "who": "TESTÇİ",
+  "text": "Test ortamında CRM'e giremiyorum… sistem mi çöktü?",
+  "say": "Test ortamında Si Ar Em'e giremiyorum, sistem mi çöktü?",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+4%",
+  "pitch": "-20Hz"
+ },
+ {
+  "id": "d2",
+  "who": "YAZILIMCI",
+  "text": "Caps Lock açık.",
+  "say": "Keps lok açık.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "-4%",
+  "pitch": "-8Hz"
+ },
+ {
+  "id": "k1",
+  "who": "PO",
+  "text": "Selam ekip, sadece dinleyeceğim! Bu arada pazarlama CRM'e kampanya ekranı istiyor. Yetişir, değil mi?",
+  "say": "Selam ekip, sadece dinleyeceğim! Bu arada pazarlama Si Ar Em'e kampanya ekranı istiyor, yetişir, değil mi?",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+24%",
+  "pitch": "+6Hz",
+  "subs": [
+   [
+    0,
+    "Selam ekip, sadece dinleyeceğim!"
+   ],
+   [
+    2.12,
+    "Bu arada pazarlama CRM'e kampanya ekranı istiyor."
+   ],
+   [
+    4.5,
+    "Yetişir, değil mi?"
+   ]
+  ]
+ },
+ {
+  "id": "d3",
+  "who": "YAZILIMCI",
+  "text": "Yetişmez.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "-6%",
+  "pitch": "-8Hz"
+ },
+ {
+  "id": "m2",
+  "who": "MİRA",
+  "text": "Onu Daily'den sonra konuşalım, olur mu?",
+  "say": "Onu Deyli'den sonra konuşalım, olur mu?",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+8%",
+  "pitch": "+2Hz"
+ },
+ {
+  "id": "k2",
+  "who": "PO",
+  "text": "Tabii! Kısaca anlatayım…",
+  "say": "Tabii, kısaca anlatayım!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+18%",
+  "pitch": "+8Hz"
+ },
+ {
+  "id": "k3",
+  "who": "PO",
+  "text": "…kampanya… rapor… SMS… çağrı merkezi…",
+  "say": "Kampanya ekranı, bir de rapor, bir de SMS, çağrı merkezi de istiyor, satış da istiyor!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+100%",
+  "pitch": "+45Hz"
+ },
+ {
+  "id": "m4",
+  "who": "MİRA",
+  "text": "Doğrusu şu: Daily, geliştiricilerin 15 dakikası; amaç sprint hedefine bakıp planı güncellemek. PO katılabilir ama yeni iş açılmaz; yeni istek Product Backlog'a girer.",
+  "say": "Doğrusu şu, Deyli, geliştiricilerin on beş dakikası, amaç, sprint hedefine bakıp planı güncellemek. Pi o katılabilir, ama yeni iş açılmaz, yeni istek, ürün iş listesine girer.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+18%",
+  "pitch": "+4Hz",
+  "burn": false
+ }
+]

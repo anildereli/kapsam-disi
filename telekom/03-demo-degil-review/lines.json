@@ -1,0 +1,71 @@
+[
+ {
+  "id": "e1",
+  "who": "EROL",
+  "text": "Kırk slayt hazır mı? Müşteri bir etkilensin!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+2%",
+  "pitch": "-22Hz"
+ },
+ {
+  "id": "m1",
+  "who": "MİRA",
+  "text": "Slayt yok Erol Bey. Çalışan ürünü göstereceğiz!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+8%",
+  "pitch": "+4Hz"
+ },
+ {
+  "id": "c1",
+  "who": "CENK",
+  "text": "Süper! Canlı görelim.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "pitch": "+16Hz"
+ },
+ {
+  "id": "a1",
+  "who": "AYŞE",
+  "text": "Şey… test ortamını habersiz bakıma almışlar.",
+  "say": "Şey. Test ortamını, habersiz bakıma almışlar.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+4%",
+  "pitch": "-20Hz"
+ },
+ {
+  "id": "e2",
+  "who": "EROL",
+  "text": "Ben demiştim: slayt!",
+  "say": "Ben demiştim. Slayt!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+0%",
+  "pitch": "-22Hz"
+ },
+ {
+  "id": "h1",
+  "who": "HİKMET",
+  "text": "Neyse, imzayı atalım da bitsin. Onaylıyoruz, değil mi?",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "m2",
+  "who": "MİRA",
+  "text": "Bir dakika… Review bir onay toplantısı değil.",
+  "say": "Bir dakika. Rivyu, bir onay toplantısı değil.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+8%",
+  "pitch": "+4Hz"
+ },
+ {
+  "id": "m3",
+  "who": "MİRA",
+  "burn": false,
+  "text": "Doğrusu şu: Sprint Review bir sunum değil, çalışma toplantısıdır. Çalışan ürün paydaşlarla incelenir, Product Backlog birlikte güncellenir. Ve Review bir onay kapısı değildir.",
+  "say": "Doğrusu şu, Sprint Rivyu bir sunum değil, çalışma toplantısıdır. Çalışan ürün paydaşlarla incelenir, ürün iş listesi birlikte güncellenir. Ve Rivyu, bir onay kapısı değildir.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+14%",
+  "pitch": "+4Hz"
+ }
+]

@@ -1,0 +1,43 @@
+1
+00:00:00,900 --> 00:00:01,830
+FÜSUN HANIM: Müjde ekip!
+
+2
+00:00:01,850 --> 00:00:04,377
+FÜSUN HANIM: Yılbaşı kampanyasını bugün basına açıkladık!
+
+3
+00:00:04,600 --> 00:00:06,650
+CEREN: Satış 31 Aralık'ta başlıyor!
+
+4
+00:00:06,650 --> 00:00:08,550
+MİRA: Ama… sprint yarın bitiyor.
+
+5
+00:00:08,550 --> 00:00:10,950
+TARIK BEY: Müşteriyi kırmayalım, sığdırırız.
+
+6
+00:00:10,950 --> 00:00:12,139
+KEREM: Sığmaz.
+
+7
+00:00:13,100 --> 00:00:16,067
+HİKMET: Ufak bir ekran canım, bir buton sadece!
+
+8
+00:00:16,750 --> 00:00:19,439
+MİRA: Bir dakika… ekranımı paylaşıyorum.
+
+9
+00:00:19,450 --> 00:00:22,090
+MİRA: Doğrusu şu: sprint hedefi korunur.
+
+10
+00:00:22,090 --> 00:00:25,150
+MİRA: Yeni istek Product Backlog'a girer; sırayı yönetici değil, PO belirler.
+
+11
+00:00:25,150 --> 00:00:28,250
+MİRA: Acilse, sonraki sprintin hedefi olur.

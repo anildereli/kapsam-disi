@@ -1,0 +1,47 @@
+1
+00:00:00,300 --> 00:00:03,600
+MİRA: Günaydın! Daily başlıyor: 15 dakika, kısa ve net.
+
+2
+00:00:03,600 --> 00:00:06,600
+KEREM: Müşteri 360 servisi bitti. Engel yok.
+
+3
+00:00:06,600 --> 00:00:09,800
+AYŞE: Test ortamında CRM'e giremiyorum… sistem mi çöktü?
+
+4
+00:00:09,800 --> 00:00:11,433
+KEREM: Caps Lock açık.
+
+5
+00:00:11,600 --> 00:00:13,700
+HİKMET: Selam ekip, sadece dinleyeceğim!
+
+6
+00:00:13,720 --> 00:00:16,080
+HİKMET: Bu arada pazarlama CRM'e kampanya ekranı istiyor.
+
+7
+00:00:16,100 --> 00:00:17,550
+HİKMET: Yetişir, değil mi?
+
+8
+00:00:17,550 --> 00:00:18,550
+KEREM: Yetişmez.
+
+9
+00:00:18,550 --> 00:00:20,850
+MİRA: Onu Daily'den sonra konuşalım, olur mu?
+
+10
+00:00:20,850 --> 00:00:22,400
+HİKMET: Tabii! Kısaca anlatayım…
+
+11
+00:00:22,400 --> 00:00:25,740
+HİKMET: …kampanya… rapor… SMS… çağrı merkezi…
+
+12
+00:00:27,200 --> 00:00:37,222
+MİRA: Doğrusu şu: Daily, geliştiricilerin 15 dakikası; amaç sprint hedefine bakıp planı güncellemek. PO katılabilir ama yeni iş açılmaz; yeni istek Product Backlog'a girer.

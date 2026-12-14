@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts.css">
+<style>
+html,body{margin:0;width:2560px;height:1440px;overflow:hidden}
+body{background:radial-gradient(circle at 50% 50%,#8a52ee 0,#7b3fe4 45%,#5b27b8 100%);position:relative;font-family:'Baloo 2'}
+.note{position:absolute;width:150px;height:150px;border:6px solid #1d1a2b;border-radius:10px;box-shadow:6px 6px 0 rgba(0,0,0,.18)}
+.note::before,.note::after{content:"";position:absolute;left:22px;right:22px;height:8px;background:rgba(29,26,43,.35);border-radius:4px}
+.note::before{top:46px}.note::after{top:76px;right:50px}
+.safe{position:absolute;left:507px;top:508px;width:1546px;height:423px;display:flex;align-items:center;gap:50px;justify-content:center}
+.av{width:380px;height:380px;border-radius:50%;border:10px solid #fff;box-shadow:0 10px 0 #1d1a2b;object-fit:cover;flex:none}
+.t1{white-space:nowrap;font-family:'Paytone One';font-size:128px;line-height:.95;color:#fff;-webkit-text-stroke:8px #1d1a2b;paint-order:stroke fill;letter-spacing:1px}
+.t2{white-space:nowrap;font-weight:800;font-size:64px;color:#ffd84a;line-height:1.1;margin-top:8px;-webkit-text-stroke:3px #1d1a2b;paint-order:stroke fill}
+.t3{white-space:nowrap;display:inline-block;margin-top:12px;font-weight:800;font-size:38px;color:#1d1a2b;background:#fff3a8;border:5px solid #1d1a2b;border-radius:16px;padding:2px 22px}
+</style></head><body>
+<script>
+const cols=['#ffd84a','#ff8fb1','#7fd8e8','#a6e27a','#ffb36b'];let s=7;const r=()=>(s=(s*9301+49297)%233280)/233280;
+for(let i=0;i<26;i++){const x=r()*2560,y=r()*1440; if(x>420&&x<2140&&y>440&&y<1000)continue;
+ const d=document.createElement('div');d.className='note';d.style.left=(x-75)+'px';d.style.top=(y-75)+'px';d.style.background=cols[i%5];d.style.transform='rotate('+((r()-.5)*24)+'deg)';document.body.appendChild(d)}
+</script>
+<div class="safe"><img class="av" src="mira.jpg"><div><div class="t1">KAPSAM DIŞI</div><div class="t2">Yazılım Mizahı</div><div class="t3">Her gün 1 Scrum / Agile skeci · doğrusu sonda</div></div></div>
+</body></html>

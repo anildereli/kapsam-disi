@@ -1,0 +1,81 @@
+[
+ {
+  "id": "f1",
+  "who": "FÜSUN",
+  "text": "Müjde ekip! Yılbaşı kampanyasını bugün basına açıkladık!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+10%",
+  "pitch": "-10Hz",
+  "subs": [
+   [
+    0,
+    "Müjde ekip!"
+   ],
+   [
+    0.95,
+    "Yılbaşı kampanyasını bugün basına açıkladık!"
+   ]
+  ]
+ },
+ {
+  "id": "c1",
+  "who": "CEREN",
+  "text": "Satış 31 Aralık'ta başlıyor!",
+  "say": "Satış otuz bir Aralık'ta başlıyor!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+16%",
+  "pitch": "+14Hz"
+ },
+ {
+  "id": "m1",
+  "who": "MİRA",
+  "text": "Ama… sprint yarın bitiyor.",
+  "say": "Ama, sprint yarın bitiyor.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz"
+ },
+ {
+  "id": "t1",
+  "who": "TARIK",
+  "text": "Müşteriyi kırmayalım, sığdırırız.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+2%",
+  "pitch": "-14Hz"
+ },
+ {
+  "id": "k1",
+  "who": "KEREM",
+  "text": "Sığmaz.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "-6%",
+  "pitch": "-8Hz"
+ },
+ {
+  "id": "h1",
+  "who": "HİKMET",
+  "text": "Ufak bir ekran canım, bir buton sadece!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+18%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "m2",
+  "who": "MİRA",
+  "text": "Bir dakika… ekranımı paylaşıyorum.",
+  "say": "Bir dakika. Ekranımı paylaşıyorum.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+8%",
+  "pitch": "+4Hz"
+ },
+ {
+  "id": "m3",
+  "who": "MİRA",
+  "text": "Doğrusu şu: sprint hedefi korunur. Yeni istek Product Backlog'a girer; sırayı yönetici değil, PO belirler. Acilse, sonraki sprintin hedefi olur.",
+  "say": "Doğrusu şu, sprint hedefi korunur. Yeni istek, ürün iş listesine girer, sırayı yönetici değil, Pi o belirler. Acilse, sonraki sprintin hedefi olur.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+16%",
+  "pitch": "+4Hz",
+  "burn": false
+ }
+]

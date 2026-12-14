@@ -1,0 +1,5 @@
+# yeniden üretilebilen ara çıktılar
+out/
+*.wav
+.cache/
+node_modules/

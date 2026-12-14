@@ -1,0 +1,35 @@
+1
+00:00:00,500 --> 00:00:03,550
+EROL BEY: Kırk slayt hazır mı? Müşteri bir etkilensin!
+
+2
+00:00:03,550 --> 00:00:06,800
+MİRA: Slayt yok Erol Bey. Çalışan ürünü göstereceğiz!
+
+3
+00:00:06,800 --> 00:00:08,767
+CENK BEY: Süper! Canlı görelim.
+
+4
+00:00:10,500 --> 00:00:13,744
+AYŞE: Şey… test ortamını habersiz bakıma almışlar.
+
+5
+00:00:13,900 --> 00:00:15,858
+EROL BEY: Ben demiştim: slayt!
+
+6
+00:00:17,200 --> 00:00:21,000
+HİKMET: Neyse, imzayı atalım da bitsin. Onaylıyoruz, değil mi?
+
+7
+00:00:22,200 --> 00:00:25,730
+MİRA: Doğrusu şu: Sprint Review bir sunum değil, çalışma toplantısıdır.
+
+8
+00:00:25,730 --> 00:00:29,740
+MİRA: Çalışan ürün paydaşlarla incelenir, Product Backlog birlikte güncellenir.
+
+9
+00:00:29,740 --> 00:00:32,722
+MİRA: Ve Review bir onay kapısı değildir.
