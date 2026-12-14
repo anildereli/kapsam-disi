@@ -3,7 +3,7 @@
 Bu dosya, sohbete ara verip başka bir oturumda devam ederken kaldığımız yeri gösterir.
 
 ## Kanal
-- Ad: **Kapsam Dışı · Yazılım Mizahı**. Kullanıcı adı adayları sırasıyla: `kapsamdisi`, `kapsamdisi.tr`, `kapsam.disi`, `kapsamdisiagile`, `kapsamdisi_yazilim`.
+- Ad: **Kapsam Dışı · Yazılım Mizahı**. Kullanıcı adı: **@kapsamdisi.yazilim** (Instagram açıldı; YouTube'da da aynısı kullanılacak, 14 Ara'da boştaydı).
 - Biçim: her gün 1 Shorts/Reels (20–40 sn, ~30 sn hedef). Yazılım ekiplerinde yaşanan gerçek hataların mizahı; sonunda Mira doğrusunu anlatır (Scrum Guide 2020, Agile, SDLC).
 - Kurallar: `SERI.md` (12 kural). En son eklenenler:
   - **9:** Gerçek kurum yok. Şirketlere harfli ad da yok ("X Telekom" değil, "telekom şirketi").
@@ -21,7 +21,7 @@ Bu dosya, sohbete ara verip başka bir oturumda devam ederken kaldığımız yer
 Her klasörde şunlar var: `.mp4` (−14 LUFS), `kapak.jpg`, `subtitles_tr.srt` ve `yayin.md` (başlık, açıklama, etiketler, saat).
 
 ## Hesaplar (sürüyor)
-- Instagram: açılmadı. Rehber `hesap/instagram-rehber.html`, metinler `hesap/INSTAGRAM.md`.
+- Instagram: **açıldı, @kapsamdisi.yazilim** (14 Ara). Kalan: biyografi, profil fotoğrafı, profesyonel hesap (metinler `hesap/INSTAGRAM.md`).
 - YouTube: mevcut Google hesabında marka hesabı olarak yeni kanal açılacak. Rehber `hesap/youtube-rehber.html`.
 - Görseller: `hesap/profil-fotografi.jpg` (1080×1080) ve `hesap/youtube-banner.jpg` (2560×1440).
 - Hesapları tarayıcıdan kurmak için ana bilgisayarda yerel bir oturum kartı önerildi: **"Instagram ve YouTube hesaplarını kur"**. Bulut oturumu bilgisayara bağlanamıyor (ANIL, Remote Control bu oturuma kapalı).

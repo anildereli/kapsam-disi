@@ -65,13 +65,10 @@ input[type=text]{width:100%;padding:8px 10px;border:2px solid #e3d6d6;border-rad
 <section class="step"><button class="h"><span class="n">3</span>Kullanıcı adı (@)</button><div class="body">
 <ol><li>Sağ üstte profil resmine tıkla → yeni kanalın seçili olduğunu kontrol et (adı "Kapsam Dışı · Yazılım Mizahı").</li>
 <li><a href="https://studio.youtube.com" target="_blank" rel="noopener">YouTube Studio</a>'yu aç → sol menüde <b class="ui">Özelleştirme</b> → <b class="ui">Temel bilgiler</b> sekmesi.</li>
-<li><b>Kullanıcı adı</b> (@) alanına <b>Instagram'da aldığın adın aynısını</b> yaz. Yeşil ✓ görürsen boştadır.</li></ol>
+<li><b>Herkese açık kullanıcı adı</b> alanına <b>Instagram'da aldığın adın aynısını</b> yaz (nokta yerine YouTube ".", "_" ve "-" kabul eder). Yeşil ✓ görürsen boştadır.</li></ol>
 <p>Aldığın adı işaretle:</p>
 <div class="names">
-<label><input type="radio" name="u" value="kapsamdisi"><code>@kapsamdisi</code> <small>en iyisi</small></label>
-<label><input type="radio" name="u" value="kapsamdisi.tr"><code>@kapsamdisi.tr</code></label>
-<label><input type="radio" name="u" value="kapsam.disi"><code>@kapsam.disi</code></label>
-<label><input type="radio" name="u" value="kapsamdisiagile"><code>@kapsamdisiagile</code></label>
+<label><input type="radio" name="u" value="kapsamdisi.yazilim"><code>@kapsamdisi.yazilim</code> <small>Instagram'daki ad · YouTube'da boşta (14 Ara)</small></label>
 <label><input type="radio" name="u" value="diger"><span>Başka bir ad aldım:</span></label>
 <input type="text" id="uother" placeholder="aldığın kullanıcı adı" hidden></div>
 <div class="tip">Henüz <b>Yayınla</b>'ya basma; aynı sayfada bir sonraki adımı da dolduracağız.</div>
@@ -85,7 +82,7 @@ Her gün 1 kısa skeç. Sonunda kıdemli analist ve Scrum Master Mira doğrusunu
 Analist, PO, yazılımcı, testçi, proje yöneticisi: kendini bul.
 Her hafta farklı bir sektör: telekom, banka, e-ticaret, havacılık…
 Karakterler ve şirketler kurgudur.<button data-copy="c-desc">Kopyala</button></div>
-<ul><li><b>Bağlantılar</b> → <b class="ui">Bağlantı ekle</b>: Başlık <code>Instagram</code>, URL <code id="iglink">https://instagram.com/kapsamdisi</code> <small>(kullanıcı adın farklıysa düzelt)</small>.</li>
+<ul><li><b>Bağlantılar</b> → <b class="ui">Bağlantı ekle</b>: Başlık <code>Instagram</code>, URL <code id="iglink">https://instagram.com/kapsamdisi.yazilim</code>.</li>
 <li><b>İletişim bilgileri</b>: boş bırak.</li></ul>
 <div class="row"><button class="btn back" data-prev>Geri</button><button class="btn go" data-next>Tamam, sonraki</button></div>
 </div></section>
@@ -107,7 +104,7 @@ Karakterler ve şirketler kurgudur.<button data-copy="c-desc">Kopyala</button></
 <li><b>Ülke</b>: Türkiye.</li>
 <li><b>Anahtar kelimeler</b> alanına yapıştır:</li></ol>
 <div class="copy" id="c-kw">yazılım mizahı, scrum, agile, sprint, product owner, scrum master, iş analisti, yazılımcı, yazılım testi, proje yönetimi, ofis mizahı, kapsam dışı<button data-copy="c-kw">Kopyala</button></div>
-<ol start="4"><li><b class="ui">Gelişmiş ayarlar</b> sekmesi → <b>Kitle</b>: <b>"Hayır, bu kanalı çocuklara yönelik değil olarak ayarla"</b> seçeneğini işaretle.</li>
+<ol start="4"><li><b class="ui">Gelişmiş ayarlar</b> sekmesi → <b>Kitle</b>: <b class="ui">Hayır, bu kanalı çocuklara yönelik olarak ayarla</b> değil, <b>"Hayır, bu kanal çocuklara yönelik değil"</b> seç.</li>
 <li><b class="ui">Kaydet</b>.</li></ol>
 <div class="warn">Kitle ayarı önemli: "çocuklara yönelik" seçilirse yorumlar kapanır ve videolar önerilerde zayıf kalır.</div>
 <div class="row"><button class="btn back" data-prev>Geri</button><button class="btn go" data-next>Tamam, sonraki</button></div>
@@ -148,7 +145,7 @@ Karakterler ve şirketler kurgudur.<button data-copy="c-desc">Kopyala</button></
 <button class="btn back" id="reset">Rehberi baştan başlat</button></div>
 </main>
 <script>
-const K='kd-yt-rehber', st=Object.assign({cur:0,path:'var',u:''},JSON.parse(localStorage.getItem(K)||'{}'));
+const K='kd-yt-rehber2', st=Object.assign({cur:0,path:'var',u:'kapsamdisi.yazilim'},JSON.parse(localStorage.getItem(K)||'{}'));
 const S=[...document.querySelectorAll('.step')], N=S.length;
 const save=()=>localStorage.setItem(K,JSON.stringify(st));
 function draw(scroll=true){
@@ -158,7 +155,7 @@ function draw(scroll=true){
   document.getElementById('ptxt').textContent=st.cur>=N?'Tamamlandı':'Adım '+(st.cur+1)+' / '+N;
   document.getElementById('fin').classList.toggle('show',st.cur>=N);
   const u=st.u||'…';document.getElementById('finu').textContent='"Kanal açıldı: @'+u+'"';
-  document.getElementById('iglink').textContent='https://instagram.com/'+(st.u||'kapsamdisi');
+  document.getElementById('iglink').textContent='https://instagram.com/kapsamdisi.yazilim';
   if(st.u){const r=document.querySelector('input[name=u][value="'+st.u+'"]');if(r)r.checked=true;else{document.querySelector('input[value=diger]').checked=true;const o=document.getElementById('uother');o.hidden=false;o.value=st.u}}
   const c=S[st.cur]||document.getElementById('fin');if(scroll&&c)c.scrollIntoView({behavior:'smooth',block:'start'});
 }

@@ -1,12 +1,12 @@
 # Bu metni bilgisayarındaki YEREL Claude oturumuna yapıştır
 
-Türkçe konuş. Kullanıcının yeni bir sosyal medya kanalı var: "Kapsam Dışı · Yazılım Mizahı" (yazılım ekipleri, Scrum ve Agile üzerine kısa mizah videoları; ana karakter Mira). Görevin, Claude masaüstü uygulamasının yerleşik tarayıcısını (Claude Browser) kullanarak hesap kurulumunu kullanıcının yerine yapmak. Kullanıcı yalnızca bilgi girecek: e-posta/telefon, doğrulama kodları, şifre ve Google girişi. Şifreleri ve kodları sohbete yazdırma; o adımlarda tarayıcıyı ona bırak ve "tamam" demesini bekle. Oturum kapatma, başka hesaplara dokunma.
+Türkçe konuş. Kullanıcı her adımı yan ekrandaki tarayıcıdan izlemek istiyor: tarayıcı panelini açık tut ve her adımda ne yaptığını tek cümleyle söyle. Formu doldurmadan önce kullanıcıdan şunları iste: kayıt e-postası (ya da telefon) ve doğum tarihi. Kullanıcının yeni bir sosyal medya kanalı var: "Kapsam Dışı · Yazılım Mizahı" (yazılım ekipleri, Scrum ve Agile üzerine kısa mizah videoları; ana karakter Mira). Görevin, Claude masaüstü uygulamasının yerleşik tarayıcısını (Claude Browser) kullanarak hesap kurulumunu kullanıcının yerine yapmak. Kullanıcı yalnızca bilgi girecek: e-posta/telefon, doğrulama kodları, şifre ve Google girişi. Şifreleri ve kodları sohbete yazdırma; o adımlarda tarayıcıyı ona bırak ve "tamam" demesini bekle. Oturum kapatma, başka hesaplara dokunma.
 
-Kullanıcı iki görseli bilgisayarına indirmiş olmalı (genelde İndirilenler klasörü): `profil-fotografi.jpg` (1080×1080, Mira, mor zemin) ve `youtube-banner.jpg` (2560×1440). Başlamadan nerede olduklarını sor ya da İndirilenler'de ara. Tarayıcıdan dosya yüklemek mümkün olmazsa o adımı kullanıcıya bırak ve tam olarak ne seçeceğini söyle.
+Görseller kullanıcının özel GitHub deposunda da var: github.com/anildereli/kapsam-disi → `hesap/` klasörü (kullanıcı GitHub'a girişliyse tarayıcıdan indirilebilir). Ayrıca bilgisayara indirmiş olabilir (İndirilenler ya da Masaüstü/KapsamDisi): `profil-fotografi.jpg` (1080×1080, Mira, mor zemin) ve `youtube-banner.jpg` (2560×1440). Başlamadan nerede olduklarını sor ya da İndirilenler'de ara. Tarayıcıdan dosya yüklemek mümkün olmazsa o adımı kullanıcıya bırak ve tam olarak ne seçeceğini söyle.
 
 ## 1. Instagram (instagram.com, tarayıcıdan)
 1. Kullanıcıya kişisel Instagram hesabı olup olmadığını sor. Varsa giriş yapmasını iste; hesap değiştirici → "Yeni hesap oluştur" yolunu kullan. Yoksa instagram.com/accounts/emailsignup ile kaydol (e-postayı/telefonu ve şifreyi kullanıcı girer).
-2. Kullanıcı adı: sırayla dene, ilk boşta olanı al: `kapsamdisi`, `kapsamdisi.tr`, `kapsam.disi`, `kapsamdisiagile`, `kapsamdisi_yazilim`.
+2. Kullanıcı adı: `kapsamdisi` ALINMIŞ (14 Aralık'ta kontrol edildi). Önce `kapsamdisi.tr`'yi al; boşta değilse sırayla `kapsam.disi`, `kapsamdisiagile`, `kapsamdisi_yazilim`.
 3. Profili düzenle:
    - Ad: `Kapsam Dışı · Yazılım Mizahı`
    - Biyografi (3 satır):

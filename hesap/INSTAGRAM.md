@@ -1,6 +1,6 @@
 # Instagram hesabı · Kapsam Dışı · Yazılım Mizahı
 
-Hesabı sen açacaksın; ben açamıyorum (telefon ya da e-posta doğrulaması gerekiyor). Bu dosyadaki her alan kopyalayıp yapıştırmaya hazır.
+**Hesap açıldı: @kapsamdisi.yazilim** (14 Aralık). Bu dosyadaki her alan kopyalayıp yapıştırmaya hazır.
 
 ## 1. Hesabı aç (5 dk)
 
