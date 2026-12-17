@@ -1,0 +1,47 @@
+1
+00:00:07,000 --> 00:00:11,000
+BERK: Paketini düşürene ‘Yükselttiğiniz için teşekkürler’ SMS’i gitmiş!
+
+2
+00:00:11,000 --> 00:00:13,550
+KEREM: Kodda sorun yok, istendiği gibi çalışıyor.
+
+3
+00:00:13,550 --> 00:00:15,950
+AYŞE: Ben de test ettim! SMS gidiyordu!
+
+4
+00:00:15,950 --> 00:00:18,306
+MİRA: Test case’lerini açar mısın?
+
+5
+00:00:19,350 --> 00:00:20,850
+MİRA: Negatif senaryo nerede?
+
+6
+00:00:20,850 --> 00:00:22,400
+AYŞE: Onu da mı yazacaktık?
+
+7
+00:00:22,400 --> 00:00:24,400
+KEREM: Bu test, eski kodda da geçer.
+
+8
+00:00:24,400 --> 00:00:27,256
+AYŞE: Ben de diyorum, ne kadar kolay geçti!
+
+9
+00:00:27,700 --> 00:00:29,870
+MİRA: Case’ler kabul kriterinden türetilir.
+
+10
+00:00:29,890 --> 00:00:33,390
+MİRA: TO-BE’de kalkan AS-IS davranışı, negatif case ile doğrulanır.
+
+11
+00:00:33,410 --> 00:00:35,267
+MİRA: Beklenen sonuç net yazılır.
+
+12
+00:00:36,600 --> 00:00:39,178
+MİRA: Daha fazlası için takipte kalın!

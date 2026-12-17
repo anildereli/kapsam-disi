@@ -1,0 +1,100 @@
+[
+ {
+  "id": "b1",
+  "who": "BERK",
+  "text": "Paketini düşürene ‘Yükselttiğiniz için teşekkürler’ SMS’i gitmiş!",
+  "say": "Paketini düşürene, yükselttiğiniz için teşekkürler esemesi gitmiş!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+18%",
+  "pitch": "-14Hz"
+ },
+ {
+  "id": "k0",
+  "who": "KEREM",
+  "text": "Kodda sorun yok, istendiği gibi çalışıyor.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "pitch": "-8Hz"
+ },
+ {
+  "id": "a1",
+  "who": "AYŞE",
+  "text": "Ben de test ettim! SMS gidiyordu!",
+  "say": "Ben de test ettim! Esemes gidiyordu!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+12%",
+  "pitch": "-20Hz"
+ },
+ {
+  "id": "m1",
+  "who": "MİRA",
+  "text": "Test case’lerini açar mısın?",
+  "say": "Test keyslerini açar mısın?",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz"
+ },
+ {
+  "id": "m2",
+  "who": "MİRA",
+  "text": "Negatif senaryo nerede?",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz"
+ },
+ {
+  "id": "a2",
+  "who": "AYŞE",
+  "text": "Onu da mı yazacaktık?",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+12%",
+  "pitch": "-20Hz"
+ },
+ {
+  "id": "k1",
+  "who": "KEREM",
+  "text": "Bu test, eski kodda da geçer.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "pitch": "-8Hz"
+ },
+ {
+  "id": "a3",
+  "who": "AYŞE",
+  "text": "Ben de diyorum, ne kadar kolay geçti!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+12%",
+  "pitch": "-20Hz"
+ },
+ {
+  "id": "m3",
+  "who": "MİRA",
+  "text": "Case’ler kabul kriterinden türetilir. TO-BE’de kalkan AS-IS davranışı, negatif case ile doğrulanır. Beklenen sonuç net yazılır.",
+  "say": "Keysler kabul kriterinden türetilir. Tu bi'de kalkan ez iz davranışı, negatif keys ile doğrulanır. Beklenen sonuç net yazılır.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Case’ler kabul kriterinden türetilir."
+   ],
+   [
+    2.19,
+    "TO-BE’de kalkan AS-IS davranışı, negatif case ile doğrulanır."
+   ],
+   [
+    5.71,
+    "Beklenen sonuç net yazılır."
+   ]
+  ]
+ },
+ {
+  "id": "m4",
+  "who": "MİRA",
+  "text": "Daha fazlası için takipte kalın!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz"
+ }
+]
