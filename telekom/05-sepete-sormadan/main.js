@@ -174,7 +174,8 @@ SH.story = t => {
 };
 
 // —— 3. Kerem: easy! ——
-SH.spkK = t => spk(t, 'KER', { ker: { holdR: 'mug', armR: { h: [70, 30], bend: 40 }, lid: .35, look: [.3, -.1], mouth: talk('KEREM', t).talking ? undefined : { o: .05, w: 1.1, sm: .5 } }, mira: { mood: 'neutral', nerv: .2 }, ayse: { brow: .4, mouth: { o: .05, w: 1.1, sm: .5 } } }, { tile: { cx: .4 } });
+SH.spkK = t => spk(t, 'KER', { ker: { holdR: 'mug', armR: { h: [70, 30], bend: 40 }, lid: .35, look: [.3, -.1], ...(talk('KEREM', t).talking ? {} : { mouth: { o: .05, w: 1.1, sm: .5 } }) }, mira: { mood: 'neutral', nerv: .2 }, ayse: { brow: .4, mouth: { o: .05, w: 1.1, sm: .5 } } }, { tile: { cx: .4 } });
+SH.spkA0 = t => spk(t, 'AYSE', { ayse: { holdR: 'lens', armR: { h: [60, 20], bend: 40 }, brow: .3, ...(talk('AYŞE', t).talking ? {} : { mouth: { o: .05, w: 1.1, sm: .6 } }) }, ker: { lid: .35, mouth: { o: .05, w: 1.1, sm: .5 } }, mira: { mood: 'neutral', nerv: .3 } });
 // —— 4. Mira: one second ——
 SH.spkM = t => spk(t, 'MIRA', { mira: { mood: 'neutral', look: [.4, -.1] }, ker: { lid: .6, mouth: { o: .3, w: .8, sm: -.2 } }, hik: { look: [-.3, 0] } });
 // —— 5. Hikmet: the goal (sticky note) ——
@@ -198,7 +199,7 @@ SH.gaze = t => {
   chrome(t);
   const up = t >= T.gaze, L = [.95, -.9];
   const P = people(t, up ? {
-    mira: { mood: 'neutral', look: L, headTilt: -.12, lid: 0, mouth: talk('MİRA', t).talking ? undefined : { o: .35, w: .7, sm: .2 } },
+    mira: { mood: 'neutral', look: L, headTilt: -.12, lid: 0, ...(talk('MİRA', t).talking ? {} : { mouth: { o: .35, w: .7, sm: .2 } }) },
     hik: { look: L, headTilt: -.1, smileEyes: 0, mouth: { o: .4, w: .7, sm: .1 } },
     ker: { look: L, lid: .05, headTilt: -.1, mouth: { o: .45, w: .7, sm: 0 } },
     ayse: { look: L, brow: 1.1, headTilt: -.12, mouth: { o: .5, w: .7, sm: .1 } },
@@ -290,7 +291,7 @@ SH.opts = t => {
     if (dim && i === 0) { reset(); g.globalAlpha = .9; stroke([[x + 140, ry - 22], [x + 640, ry - 22]], 8, { line: '#e8463c' }); g.globalAlpha = 1; }
   });
   reset(); stamp(x + 820, y + 450, 'PO KARARI ✓', T.decide, t, '#2e9e4f', 46, -.1);
-  const P = people(t, { hik: t >= T.decide ? { mouth: talk('HİKMET', t).talking ? undefined : { o: .1, w: 1.1, sm: .8 } } : {}, mira: { mood: t >= T.decide ? 'happy' : 'neutral' }, ker: { lid: .45 }, ayse: { look: [-.2, -.2] } });
+  const P = people(t, { hik: t >= T.decide ? { ...(talk('HİKMET', t).talking ? {} : { mouth: { o: .1, w: 1.1, sm: .8 } }) } : {}, mira: { mood: t >= T.decide ? 'happy' : 'neutral' }, ker: { lid: .45 }, ayse: { look: [-.2, -.2] } });
   thumbRow(t, P);
 };
 
@@ -543,9 +544,9 @@ function events() {
   add('popIn', .2, { v: .4 });
   add('whoosh', T.share, { v: .3 }); add('popIn', T.share + .1, { v: .5 });
   T.chips.forEach(c => add('pop', c, { v: .45 }));
-  add('whoosh', 8.33, { v: .2 });
+  for (const s of SHOTS.slice(2, 6)) add('whoosh', s[0], { v: .2 });
   add('recordScratch', T.stop, { v: .6 });
-  add('whoosh', 12.7, { v: .2 }); add('popIn', T.note, { v: .6 });
+  add('popIn', T.note, { v: .6 }); add('whoosh', SHOTS[8][0], { v: .2 });
   add('whoosh', T.gaze - .05, { v: .35 }); add('boing', T.gaze, { v: .3 });
   add('portalOpen', T.portal, { v: .75 }); add('portalHum', T.portal + .1, { d: T.back1 - T.portal, v: .55 });
   add('ooh', T.portal + .15, { d: 1.2, v: .6, n: 24 });

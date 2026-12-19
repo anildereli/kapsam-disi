@@ -18,7 +18,7 @@ Bu dosya, sohbete ara verip başka bir oturumda devam ederken kaldığımız yer
 | Sal 15 Ara | 02 Yılbaşına Yetişsin (acil toplantı) | `telekom/02-yilbasina-yetissin/` |
 | Çar 16 Ara | 03 Demo Değil, Review (Sprint Review) | `telekom/03-demo-degil-review/` |
 | Cum 18 Ara | 04 SMS Gitti mi? Gitti! (test case tasarımı; kullanıcının gerçek olayı) · onaylandı | `telekom/04-sms-gitti-mi/` |
-| Cmt 19 Ara | 05 Sepete Sormadan Koyma (Refinement; sektörsüz, portal sahnesi, yumuşak kamera) · onay bekliyor | `telekom/05-sepete-sormadan/` |
+| Cmt 19 Ara | 05 Sepete Sormadan Koyma (Refinement; sektörsüz, portal sahnesi, yumuşak kamera, 54 sn) · onay bekliyor | `telekom/05-sepete-sormadan/` |
 
 Her klasörde şunlar var: `.mp4` (−14 LUFS), `kapak.jpg`, `subtitles_tr.srt` ve `yayin.md` (başlık, açıklama, etiketler, saat).
 

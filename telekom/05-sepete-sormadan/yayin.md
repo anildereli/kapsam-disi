@@ -1,6 +1,6 @@
 # Yayın paketi · 05: Sepete Sormadan Koyma
 **Kanal:** Kapsam Dışı · Yazılım Mizahı · **Seri:** Hafta 1 (bölümde şirket ya da sektör adı geçmiyor)
-**Dosyalar:** `sepete-sormadan.mp4` (40,0 sn, 1080×1920) · `kapak.jpg` · `subtitles_tr.srt`
+**Dosyalar:** `sepete-sormadan.mp4` (54,0 sn, 1080×1920) · `kapak.jpg` · `subtitles_tr.srt`
 **Ders:** Refinement: talepten ihtiyaca; iş hedefi, alternatif + etki analizi, önceliği PO belirler (Scrum Guide 2020 · Ron Jeffries 3C)
 **Paylaşım:** Cumartesi 19 Aralık 2026
 
@@ -37,7 +37,7 @@ refinement, backlog refinement, product backlog, product owner, iş analisti, et
 
 **Ayarlar:**
 - Altyazı: `subtitles_tr.srt` dosyasını Türkçe altyazı olarak yükle.
-- Kapak: uygulamada müşterinin ödeme ekranı karesini seç (≈18. sn). Kapak görseli yükleme seçeneği çıkarsa `kapak.jpg`'yi yükle.
+- Kapak: uygulamada müşterinin ödeme ekranı karesini seç (≈25. sn). Kapak görseli yükleme seçeneği çıkarsa `kapak.jpg`'yi yükle.
 - Çocuklar için yapılmadı: **Hayır**.
 
 ---
