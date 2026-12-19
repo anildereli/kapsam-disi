@@ -18,6 +18,7 @@ Bu dosya, sohbete ara verip başka bir oturumda devam ederken kaldığımız yer
 | Sal 15 Ara | 02 Yılbaşına Yetişsin (acil toplantı) | `telekom/02-yilbasina-yetissin/` |
 | Çar 16 Ara | 03 Demo Değil, Review (Sprint Review) | `telekom/03-demo-degil-review/` |
 | Cum 18 Ara | 04 SMS Gitti mi? Gitti! (test case tasarımı; kullanıcının gerçek olayı) · onaylandı | `telekom/04-sms-gitti-mi/` |
+| Cmt 19 Ara | 05 Sepete Sormadan Koyma (Refinement; sektörsüz, portal sahnesi, yumuşak kamera) · onay bekliyor | `telekom/05-sepete-sormadan/` |
 
 Her klasörde şunlar var: `.mp4` (−14 LUFS), `kapak.jpg`, `subtitles_tr.srt` ve `yayin.md` (başlık, açıklama, etiketler, saat).
 
@@ -29,7 +30,7 @@ Her klasörde şunlar var: `.mp4` (−14 LUFS), `kapak.jpg`, `subtitles_tr.srt` 
 
 ## Sıradaki işler
 1. Hesaplar açılınca 01 Davetsiz PO ilk paylaşım olacak. Instagram biyografisine YouTube bağlantısı eklenecek.
-2. Telekom 05 "Retro: Her Şey Harikaydı" (04 kullanıcının gerçek olayıyla değişti). Ardından 05–07 (`telekom/PLAN.md`). Hepsi etkinlik kartı, sitcom sesi, Paytone One yazı tipi ve −8% Mira ile hazırlanacak.
+2. Sıradaki: "Retro: Her Şey Harikaydı" (05 Sepete Sormadan Koyma ile yer değiştirdi). Ardından 05–07 (`telekom/PLAN.md`). Hepsi etkinlik kartı, sitcom sesi, Paytone One yazı tipi ve −8% Mira ile hazırlanacak.
 3. Hafta 2: banka (`banka/PLAN.md`).
 
 ## Teknik

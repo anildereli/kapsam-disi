@@ -1,0 +1,75 @@
+1
+00:00:00,350 --> 00:00:01,780
+MİRA: Refinement başlıyor.
+
+2
+00:00:01,800 --> 00:00:04,300
+MİRA: Backlog’un ilk maddesini birlikte netleştirelim.
+
+3
+00:00:04,300 --> 00:00:05,320
+HİKMET: Satışın talebi:
+
+4
+00:00:05,340 --> 00:00:08,400
+HİKMET: Ürünü alan herkesin sepetine ek hizmet otomatik eklensin.
+
+5
+00:00:08,400 --> 00:00:10,400
+KEREM: İki satırlık iş. Yarın biter!
+
+6
+00:00:10,400 --> 00:00:12,750
+MİRA: Bir saniye. Asıl iş hedefi ne?
+
+7
+00:00:12,750 --> 00:00:14,400
+HİKMET: Sepet ortalamasını artırmak.
+
+8
+00:00:14,400 --> 00:00:17,144
+MİRA: Bir de müşterinin gözünden bakalım.
+
+9
+00:00:17,450 --> 00:00:19,472
+MÜŞTERİ: Bunu ben eklemedim ki!
+
+10
+00:00:20,550 --> 00:00:23,000
+AYŞE: Yarım günlük iş üç aylık şikâyet oldu!
+
+11
+00:00:23,000 --> 00:00:25,100
+MİRA: Seçenekleri etkisiyle masaya koyalım.
+
+12
+00:00:25,100 --> 00:00:27,030
+HİKMET: Ödeme adımında öneriyle başlayalım.
+
+13
+00:00:27,050 --> 00:00:28,300
+HİKMET: Sonucu ölçeriz.
+
+14
+00:00:28,300 --> 00:00:29,770
+MİRA: Kabul kriterleri net.
+
+15
+00:00:29,790 --> 00:00:31,950
+MİRA: Bu iş artık yeni sprinte hazır.
+
+16
+00:00:31,950 --> 00:00:33,520
+MİRA: Önce iş hedefini sor.
+
+17
+00:00:33,540 --> 00:00:35,750
+MİRA: Alternatifleri etki analiziyle sun.
+
+18
+00:00:35,770 --> 00:00:37,400
+MİRA: Önceliği PO belirler.
+
+19
+00:00:37,400 --> 00:00:39,978
+MİRA: Daha fazlası için takipte kalın!

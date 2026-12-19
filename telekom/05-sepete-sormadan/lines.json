@@ -1,0 +1,162 @@
+[
+ {
+  "id": "m0",
+  "who": "MİRA",
+  "text": "Refinement başlıyor. Backlog’un ilk maddesini birlikte netleştirelim.",
+  "say": "Rifaynmınt başlıyor. Bekloğun ilk maddesini birlikte netleştirelim.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Refinement başlıyor."
+   ],
+   [
+    1.45,
+    "Backlog’un ilk maddesini birlikte netleştirelim."
+   ]
+  ]
+ },
+ {
+  "id": "h1",
+  "who": "HİKMET",
+  "text": "Satışın talebi: ürünü alan herkesin sepetine ek hizmet otomatik eklensin.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz",
+  "subs": [
+   [
+    0,
+    "Satışın talebi:"
+   ],
+   [
+    1.04,
+    "Ürünü alan herkesin sepetine ek hizmet otomatik eklensin."
+   ]
+  ]
+ },
+ {
+  "id": "k1",
+  "who": "KEREM",
+  "text": "İki satırlık iş. Yarın biter!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "pitch": "-8Hz"
+ },
+ {
+  "id": "m1",
+  "who": "MİRA",
+  "text": "Bir saniye. Asıl iş hedefi ne?",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz"
+ },
+ {
+  "id": "h2",
+  "who": "HİKMET",
+  "text": "Sepet ortalamasını artırmak.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "m2",
+  "who": "MİRA",
+  "text": "Bir de müşterinin gözünden bakalım.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz"
+ },
+ {
+  "id": "c1",
+  "who": "MÜŞTERİ",
+  "text": "Bunu ben eklemedim ki!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+14%",
+  "pitch": "+14Hz"
+ },
+ {
+  "id": "a1",
+  "who": "AYŞE",
+  "text": "Yarım günlük iş üç aylık şikâyet oldu!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+12%",
+  "pitch": "-20Hz"
+ },
+ {
+  "id": "m3",
+  "who": "MİRA",
+  "text": "Seçenekleri etkisiyle masaya koyalım.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz"
+ },
+ {
+  "id": "h3",
+  "who": "HİKMET",
+  "text": "Ödeme adımında öneriyle başlayalım. Sonucu ölçeriz.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz",
+  "subs": [
+   [
+    0,
+    "Ödeme adımında öneriyle başlayalım."
+   ],
+   [
+    1.95,
+    "Sonucu ölçeriz."
+   ]
+  ]
+ },
+ {
+  "id": "m4",
+  "who": "MİRA",
+  "text": "Kabul kriterleri net. Bu iş artık yeni sprinte hazır.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Kabul kriterleri net."
+   ],
+   [
+    1.49,
+    "Bu iş artık yeni sprinte hazır."
+   ]
+  ]
+ },
+ {
+  "id": "m5",
+  "who": "MİRA",
+  "text": "Önce iş hedefini sor. Alternatifleri etki analiziyle sun. Önceliği PO belirler.",
+  "say": "Önce iş hedefini sor. Alternatifleri etki analiziyle sun. Önceliği pi o belirler.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Önce iş hedefini sor."
+   ],
+   [
+    1.59,
+    "Alternatifleri etki analiziyle sun."
+   ],
+   [
+    3.82,
+    "Önceliği PO belirler."
+   ]
+  ]
+ },
+ {
+  "id": "m6",
+  "who": "MİRA",
+  "text": "Daha fazlası için takipte kalın!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz"
+ }
+]
