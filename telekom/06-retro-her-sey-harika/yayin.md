@@ -38,7 +38,7 @@ retrospective, sprint retrospective, retro, start stop continue, scrum master, p
 
 **Ayarlar:**
 - Altyazı: `subtitles_tr.srt` dosyasını Türkçe altyazı olarak yükle.
-- Kapak: uygulamada Stop kartındaki S19–S22 damgalarının göründüğü kareyi seç (≈15. sn). Kapak görseli yükleme seçeneği çıkarsa `kapak.jpg`'yi yükle.
+- Kapak: videonun **30. saniyesi** (retro panosu, kart yağmuru). Kapak görseli yükleme seçeneği çıkarsa `kapak.jpg`'yi yükle (30. saniye karesi + başlık); yoksa zaman çizelgesinde 30. saniyeyi seç.
 - Çocuklar için yapılmadı: **Hayır**.
 
 ---
@@ -64,6 +64,6 @@ Sizin retrolarınızda hangi kart sprintlerdir bekliyor? Yorumlara yazın 👇
 ```
 
 **Ayarlar:**
-- Kapak: "Kapağı düzenle" → "Film rulosundan ekle" → `kapak.jpg`. Profil ızgarası önizlemesinde başlığın tam göründüğünü kontrol et.
+- Kapak: **30. saniyedeki kare.** "Kapağı düzenle" → "Film rulosundan ekle" → `kapak.jpg` (30. saniye karesi + başlık). Film rulosu seçeneği yoksa videodaki kaydırıcıyı 30. saniyeye getir; başlıksız kare `kapak-30sn-video-karesi.jpg` olarak da var. Profil ızgarası önizlemesinde başlığın tam göründüğünü kontrol et.
 - Altyazı videoya gömülü. Instagram'ın otomatik altyazısını **kapat**, yoksa iki altyazı üst üste biner.
 - Ses: orijinal ses.
