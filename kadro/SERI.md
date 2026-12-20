@@ -23,6 +23,7 @@ Scrum, Agile ve SDLC kavramlarını **öğretmek**. Her video **ders niteliğind
 12. **Akıcı ve tempolu konuşma:** (17 Ara: "daha akıcı ve hızlı") Mira **+6%** (EmelNeural, +4Hz), Berk **+18%**, Ayşe **+12%**, Kerem **+8%**. Cümle içi duraklamalar en çok ~0,3 sn (voice.py); replikler arası boşluk ~0,15 sn. Seslendirme metninde gereksiz virgül kullanılmaz. Ders repliği en çok **~130 karakter**; süre yetmezse cümle kısaltılır.
 13. **Hesap adı ve kapanış:** Her videoda **@kapsamdisi.yazilim** görünür (üstteki marka bandında ve sondaki kapanış kartında). Video, Mira'nın **"Daha fazlası için takipte kalın!"** gibi kısa bir takip çağrısıyla biter.
 14. **Dersler genel ve profesyonel:** Mira'nın dersi bölümdeki olayı tekrar etmez (ör. "SMS" demez); konunun genel kuralını **kıdemli bir analistin sektör diliyle** anlatır (kabul kriteri, AS-IS / TO-BE, pozitif / negatif senaryo, ön koşul, beklenen sonuç, etki analizi gibi terimlerle).
+15. **Product Owner:** Konuşmalarda "PO" kısaltması söylenmez; karakterler **"Product Owner"** der (seslendirmede "prodakt ovnır"). Ekrandaki kısa etiketlerde ("HİKMET · Product Owner") de açık hali tercih edilir.
 
 ## Dünya
 - **Telekom şirketi: müşteri.** İnternet (fiber, ADSL), IPTV, uydu TV ve yan ürünler (modem, ek paket, cihaz, statik IP vb.) satan bir telekom şirketi. Bu ürünleri kendi **CRM uygulaması** üzerinden satar ve yönetir.

@@ -19,6 +19,7 @@ Bu dosya, sohbete ara verip başka bir oturumda devam ederken kaldığımız yer
 | Çar 16 Ara | 03 Demo Değil, Review (Sprint Review) | `telekom/03-demo-degil-review/` |
 | Cum 18 Ara | 04 SMS Gitti mi? Gitti! (test case tasarımı; kullanıcının gerçek olayı) · onaylandı | `telekom/04-sms-gitti-mi/` |
 | Cmt 19 Ara | 05 Sepete Sormadan Koyma (Refinement; sektörsüz, portal sahnesi, yumuşak kamera, 54 sn) · onaylandı | `telekom/05-sepete-sormadan/` |
+| Paz 20 Ara | 06 Retro: Her Şey Harikaydı (Start/Stop/Continue panosu, müdür retroda, 49,6 sn) · onay bekliyor | `telekom/06-retro-her-sey-harika/` |
 
 Her klasörde şunlar var: `.mp4` (−14 LUFS), `kapak.jpg`, `subtitles_tr.srt` ve `yayin.md` (başlık, açıklama, etiketler, saat).
 
@@ -30,7 +31,7 @@ Her klasörde şunlar var: `.mp4` (−14 LUFS), `kapak.jpg`, `subtitles_tr.srt` 
 
 ## Sıradaki işler
 1. Hesaplar açılınca 01 Davetsiz PO ilk paylaşım olacak. Instagram biyografisine YouTube bağlantısı eklenecek.
-2. Sıradaki: "Retro: Her Şey Harikaydı" (05 Sepete Sormadan Koyma ile yer değiştirdi). Ardından 05–07 (`telekom/PLAN.md`). Hepsi etkinlik kartı, sitcom sesi, Paytone One yazı tipi ve −8% Mira ile hazırlanacak.
+2. Sıradaki konular: "2 Yazılımcıya 40 Story", "Fatura Var, Hizmet Yok", "Defect Kimin?" (`telekom/PLAN.md`). Konuşmada "PO" değil "Product Owner" (SERI kural 15). Hepsi etkinlik kartı, sitcom sesi, Paytone One yazı tipi ve −8% Mira ile hazırlanacak.
 3. Hafta 2: banka (`banka/PLAN.md`).
 
 ## Teknik

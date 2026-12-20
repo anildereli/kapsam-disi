@@ -1,0 +1,169 @@
+[
+ {
+  "id": "m0",
+  "who": "MİRA",
+  "text": "Sprint retrospektifine hoş geldiniz. Bugün Start, Stop, Continue formatıyla ilerleyelim.",
+  "say": "Sprint retrospektifine hoş geldiniz. Bugün start, stap, kontinyu formatıyla ilerleyelim.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Sprint retrospektifine hoş geldiniz."
+   ],
+   [
+    2.45,
+    "Bugün Start, Stop, Continue formatıyla ilerleyelim."
+   ]
+  ]
+ },
+ {
+  "id": "t1",
+  "who": "TARIK",
+  "text": "Ben sadece dinleyeceğim. Rahat olun.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "pitch": "-14Hz"
+ },
+ {
+  "id": "k1",
+  "who": "KEREM",
+  "text": "Bence her şey aynen devam etsin.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "pitch": "-8Hz"
+ },
+ {
+  "id": "a1",
+  "who": "AYŞE",
+  "text": "Kesinlikle. Hiçbir sorun yaşamadık.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+12%",
+  "pitch": "-20Hz"
+ },
+ {
+  "id": "m1",
+  "who": "MİRA",
+  "text": "Ama Stop kolonundaki bu kart dört sprinttir duruyor.",
+  "say": "Ama stap kolonundaki bu kart dört sprinttir duruyor.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz"
+ },
+ {
+  "id": "m2",
+  "who": "MİRA",
+  "text": "Tarık Bey katılımınız için teşekkürler. Retro ekibin güvenli alanı. Çıktıları size ayrıca paylaşırım.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Tarık Bey katılımınız için teşekkürler."
+   ],
+   [
+    2.37,
+    "Retro ekibin güvenli alanı."
+   ],
+   [
+    4.25,
+    "Çıktıları size ayrıca paylaşırım."
+   ]
+  ]
+ },
+ {
+  "id": "t2",
+  "who": "TARIK",
+  "text": "Anladım. Kolay gelsin!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "pitch": "-14Hz"
+ },
+ {
+  "id": "a2",
+  "who": "AYŞE",
+  "text": "Test ortamı dört sprinttir çöküyor!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+12%",
+  "pitch": "-20Hz"
+ },
+ {
+  "id": "k2",
+  "who": "KEREM",
+  "text": "Code review de iki gün bekliyor!",
+  "say": "Kod rivyu da iki gün bekliyor!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "pitch": "-8Hz"
+ },
+ {
+  "id": "m3",
+  "who": "MİRA",
+  "text": "Hepsini birden çözmeyelim. Oylayalım ve en etkili olanı sahibiyle sprinte alalım.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Hepsini birden çözmeyelim."
+   ],
+   [
+    1.68,
+    "Oylayalım ve en etkili olanı sahibiyle sprinte alalım."
+   ]
+  ]
+ },
+ {
+  "id": "k3",
+  "who": "KEREM",
+  "text": "Sahibi benim. Sprint 23’te izleme ve otomatik yeniden başlatma ekliyorum.",
+  "say": "Sahibi benim. Sprint yirmi üçte izleme ve otomatik yeniden başlatma ekliyorum.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "pitch": "-8Hz",
+  "subs": [
+   [
+    0,
+    "Sahibi benim."
+   ],
+   [
+    1.11,
+    "Sprint 23’te izleme ve otomatik yeniden başlatma ekliyorum."
+   ]
+  ]
+ },
+ {
+  "id": "m4",
+  "who": "MİRA",
+  "text": "Retro Scrum ekibinindir. Güvenli ortamda süreç, araçlar ve DoD incelenir. Sahibi belli iyileştirme sonraki sprinte girer.",
+  "say": "Retro, Scrum ekibinindir. Güvenli ortamda süreç, araçlar ve definişın of dan incelenir. Sahibi belli iyileştirme sonraki sprinte girer.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Retro Scrum ekibinindir."
+   ],
+   [
+    1.87,
+    "Güvenli ortamda süreç, araçlar ve DoD incelenir."
+   ],
+   [
+    5.54,
+    "Sahibi belli iyileştirme sonraki sprinte girer."
+   ]
+  ]
+ },
+ {
+  "id": "m5",
+  "who": "MİRA",
+  "text": "Daha fazlası için takipte kalın!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz"
+ }
+]
