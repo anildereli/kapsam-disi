@@ -39,41 +39,49 @@ MİRA: Çıktıları size ayrıca paylaşırım.
 TARIK BEY: Anladım. Kolay gelsin!
 
 11
-00:00:25,100 --> 00:00:27,150
-AYŞE: Test ortamı dört sprinttir çöküyor!
+00:00:25,100 --> 00:00:27,530
+AYŞE: Başka testçiler tanımları habersiz değiştiriyor!
 
 12
-00:00:27,150 --> 00:00:28,950
-KEREM: Code review de iki gün bekliyor!
+00:00:27,550 --> 00:00:29,000
+AYŞE: Testlerim boşa gidiyor!
 
 13
-00:00:28,950 --> 00:00:30,610
-MİRA: Hepsini birden çözmeyelim.
+00:00:29,000 --> 00:00:30,800
+KEREM: Code review de iki gün bekliyor!
 
 14
-00:00:30,630 --> 00:00:33,560
-MİRA: Oylayalım ve en etkili olanı sahibiyle sprinte alalım.
+00:00:30,800 --> 00:00:32,460
+MİRA: Hepsini birden çözmeyelim.
 
 15
-00:00:33,560 --> 00:00:34,650
-KEREM: Sahibi benim.
+00:00:32,480 --> 00:00:35,400
+MİRA: Oylayalım ve en etkili olanı sahibiyle sprinte alalım.
 
 16
-00:00:34,670 --> 00:00:38,500
-KEREM: Sprint 23’te izleme ve otomatik yeniden başlatma ekliyorum.
+00:00:35,400 --> 00:00:36,330
+AYŞE: Sahibi benim.
 
 17
-00:00:38,500 --> 00:00:40,350
-MİRA: Retro Scrum ekibinindir.
+00:00:36,350 --> 00:00:38,380
+AYŞE: Sprint 23’te tanım değişiklikleri için
 
 18
-00:00:40,370 --> 00:00:44,020
-MİRA: Güvenli ortamda süreç, araçlar ve DoD incelenir.
+00:00:38,400 --> 00:00:40,692
+AYŞE: kayıt ve bildirim kuralını başlatıyorum.
 
 19
-00:00:44,040 --> 00:00:46,950
-MİRA: Sahibi belli iyileştirme sonraki sprinte girer.
+00:00:40,750 --> 00:00:42,600
+MİRA: Retro Scrum ekibinindir.
 
 20
-00:00:46,950 --> 00:00:49,528
+00:00:42,620 --> 00:00:46,270
+MİRA: Güvenli ortamda süreç, araçlar ve DoD incelenir.
+
+21
+00:00:46,290 --> 00:00:49,200
+MİRA: Sahibi belli iyileştirme sonraki sprinte girer.
+
+22
+00:00:49,200 --> 00:00:51,778
 MİRA: Daha fazlası için takipte kalın!

@@ -134,12 +134,12 @@ const BX = [44, 380, 716], CW = 320, BY = TOP + 165;
 // cards: column, text lines, time it lands (-1 = already there), votes at the dot vote
 const CARDS = [
   { c: 2, l: ['Daily 15 dk’da', 'bitiyor'], t: -1, v: 1 },
-  { c: 1, l: ['Test ortamı çökünce', 'yeniden başlatıp', 'geçmek'], t: -1, v: 2, old: true },
+  { c: 1, l: ['Test tanımlarını', 'haber vermeden', 'değiştirmek'], t: -1, v: 2, old: true },
   { c: 2, l: ['Her şey harika'], t: T.cardK, v: 0 },
   { c: 2, l: ['Sorun yok,', 'aynen devam'], t: T.cardA, v: 0 },
   { c: 1, l: ['Akşam 6’da deploy'], t: T.rain[0], v: 1 },
   { c: 1, l: ['Code review’ı', '2 gün bekletmek'], t: T.rain[3], v: 2 },
-  { c: 0, l: ['Test ortamına izleme', 've otomatik', 'yeniden başlatma'], t: T.rain[1], v: 5, win: true },
+  { c: 0, l: ['Tanım değişikliğine', 'kayıt ve bildirim', 'kuralı'], t: T.rain[1], v: 5, win: true },
   { c: 0, l: ['Günlük code', 'review saati'], t: T.rain[2], v: 3 },
   { c: 0, l: ['Retro aksiyonuna', 'sahip atansın'], t: T.rain[4], v: 1 },
 ];
@@ -194,7 +194,7 @@ function boardShot(t) {
   for (const [cd, y0] of LAYOUT) card(cd, y0, t);
   // the owner stamp on the winning card
   const wl = LAYOUT.find(([cd]) => cd.win);
-  reset(); stamp(BX[0] + CW / 2 - 12, wl[1] + 44 + wl[0].l.length * 34 + 44, ['SAHİP: KEREM', 'SPRINT 23'], T.owner, t, '#7b3fe4', 30, -.06);
+  reset(); stamp(BX[0] + CW / 2 - 12, wl[1] + 44 + wl[0].l.length * 34 + 44, ['SAHİP: AYŞE', 'SPRINT 23'], T.owner, t, '#7b3fe4', 30, -.06);
   const P = people(t, { mira: { mood: t >= T.vote0 ? 'happy' : 'neutral' } });
   thumbRow(t, P);
 }
@@ -402,7 +402,7 @@ function TEXTS(t) {
       const key = cd.win || (cd.old && t >= 8.7) || cd.t === T.cardK || cd.t === T.cardA;   // the old Stop card is read when the camera stops on it
       out.push({ id: 'card' + CARDS.indexOf(cd), text: cd.l.join(' '), x0: BX[cd.c], y0, x1: BX[cd.c] + CW, y1: y0 + cardH(cd), pass: !key });   // background cards are atmosphere; the story cards are timed
     }
-    if (t >= T.owner + .15) out.push({ id: 'owner', text: 'SAHİP: KEREM SPRINT 23', x0: 200, y0: 700, x1: 600, y1: 830, pass: true });   // Kerem says it aloud (subtitle)
+    if (t >= T.owner + .15) out.push({ id: 'owner', text: 'SAHİP: AYŞE SPRINT 23', x0: 200, y0: 700, x1: 600, y1: 830, pass: true });   // Ayşe says it aloud (subtitle)
   }
   if (name === 'spkT' && t >= T.book + .15) out.push({ id: 'book', text: 'PERFORMANS NOTLARI', x0: 650, y0: 660, x1: 1000, y1: 880 });
   if (name === 'leave' && t >= T.left + .15) out.push({ id: 'left', text: 'TARIK BEY · ayrıldı', x0: 30, y0: 1230, x1: 520, y1: 1285, pass: true });
