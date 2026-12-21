@@ -1,0 +1,281 @@
+[
+ {
+  "id": "m0",
+  "who": "MİRA",
+  "text": "Sprint 23 planlamasına hoş geldiniz. Product Backlog ekranda. Önce sprint hedefini, sonra alacağımız maddeleri netleştirelim.",
+  "say": "Sprint yirmi üç planlamasına hoş geldiniz. Prodakt bekloğ ekranda. Önce sprint hedefini, sonra alacağımız maddeleri netleştirelim.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Sprint 23 planlamasına hoş geldiniz."
+   ],
+   [
+    2.7,
+    "Product Backlog ekranda."
+   ],
+   [
+    4.3,
+    "Önce sprint hedefini,"
+   ],
+   [
+    5.65,
+    "sonra alacağımız maddeleri netleştirelim."
+   ]
+  ]
+ },
+ {
+  "id": "h1",
+  "who": "HİKMET",
+  "text": "Yukarıdan talimat geldi: bu listenin hepsi yılbaşından önce bitecek. Hem artık kodu yapay zekâ yazıyor!",
+  "say": "Yukarıdan talimat geldi. Bu listenin hepsi yılbaşından önce bitecek. Hem artık kodu yapay zekâ yazıyor!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz",
+  "subs": [
+   [
+    0,
+    "Yukarıdan talimat geldi:"
+   ],
+   [
+    1.55,
+    "bu listenin hepsi yılbaşından önce bitecek."
+   ],
+   [
+    3.95,
+    "Hem artık kodu yapay zekâ yazıyor!"
+   ]
+  ]
+ },
+ {
+  "id": "o1",
+  "who": "ORKUN",
+  "text": "Kırk mı?",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz"
+ },
+ {
+  "id": "k1",
+  "who": "KEREM",
+  "text": "Yapay zekâ kodlamayı gerçekten hızlandırıyor. Ama review, test ve canlıya çıkış yine aynı özeni istiyor.",
+  "say": "Yapay zekâ kodlamayı gerçekten hızlandırıyor. Ama rivyu, test ve canlıya çıkış yine aynı özeni istiyor.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "pitch": "-8Hz",
+  "subs": [
+   [
+    0,
+    "Yapay zekâ kodlamayı gerçekten hızlandırıyor."
+   ],
+   [
+    2.7,
+    "Ama review, test ve canlıya çıkış yine aynı özeni istiyor."
+   ]
+  ]
+ },
+ {
+  "id": "a1",
+  "who": "AYŞE",
+  "text": "Test edilmeyen hızlı kod, hızlı gelen defect demek! Bu arada Kerem, sen yarın izne çıkmıyor muydun?",
+  "say": "Test edilmeyen hızlı kod hızlı gelen difekt demek! Bu arada Kerem, sen yarın izne çıkmıyor muydun?",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+12%",
+  "pitch": "-20Hz",
+  "subs": [
+   [
+    0,
+    "Test edilmeyen hızlı kod, hızlı gelen defect demek!"
+   ],
+   [
+    2.55,
+    "Bu arada Kerem, sen yarın izne çıkmıyor muydun?"
+   ]
+  ]
+ },
+ {
+  "id": "k2",
+  "who": "KEREM",
+  "text": "Evet, iki hafta. Kapasite tablosuna kimse yazmamış.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+8%",
+  "pitch": "-8Hz",
+  "subs": [
+   [
+    0,
+    "Evet, iki hafta."
+   ],
+   [
+    1.3,
+    "Kapasite tablosuna kimse yazmamış."
+   ]
+  ]
+ },
+ {
+  "id": "o2",
+  "who": "ORKUN",
+  "text": "Yani… sadece ben.",
+  "say": "Yani... sadece ben.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz"
+ },
+ {
+  "id": "m1",
+  "who": "MİRA",
+  "text": "Hikmet, Sprint 22 review’ında netleşen taleplerimiz bunlar. Önceliği hangisine vereceğiz?",
+  "say": "Hikmet, sprint yirmi iki rivyusunda netleşen taleplerimiz bunlar. Önceliği hangisine vereceğiz?",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Hikmet, Sprint 22 review’ında"
+   ],
+   [
+    1.9,
+    "netleşen taleplerimiz bunlar."
+   ],
+   [
+    3.7,
+    "Önceliği hangisine vereceğiz?"
+   ]
+  ]
+ },
+ {
+  "id": "h2",
+  "who": "HİKMET",
+  "text": "Yılbaşı yaklaşıyor. Önceliğimiz yılbaşı kampanyasının satışa çıkması ve buna bağlı talepler.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz",
+  "subs": [
+   [
+    0,
+    "Yılbaşı yaklaşıyor."
+   ],
+   [
+    1.3,
+    "Önceliğimiz yılbaşı kampanyasının satışa çıkması"
+   ],
+   [
+    3.85,
+    "ve buna bağlı talepler."
+   ]
+  ]
+ },
+ {
+  "id": "m2",
+  "who": "MİRA",
+  "text": "O zaman sprint hedefimiz: yılbaşı kampanyasını satışa açmak. Orkun, yapay zekâ desteğiyle kapasitene sığan bağlı maddeleri seç.",
+  "say": "O zaman sprint hedefimiz yılbaşı kampanyasını satışa açmak. Orkun, yapay zekâ desteğiyle kapasitene sığan bağlı maddeleri seç.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "O zaman sprint hedefimiz:"
+   ],
+   [
+    1.3,
+    "yılbaşı kampanyasını satışa açmak."
+   ],
+   [
+    3.45,
+    "Orkun, yapay zekâ desteğiyle"
+   ],
+   [
+    5.0,
+    "kapasitene sığan bağlı maddeleri seç."
+   ]
+  ]
+ },
+ {
+  "id": "o3",
+  "who": "ORKUN",
+  "text": "İlk yedi madde. On dokuz puan. Hedefe yeter.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz",
+  "subs": [
+   [
+    0,
+    "İlk yedi madde."
+   ],
+   [
+    1.05,
+    "On dokuz puan."
+   ],
+   [
+    2.15,
+    "Hedefe yeter."
+   ]
+  ]
+ },
+ {
+  "id": "h3",
+  "who": "HİKMET",
+  "text": "Peki yukarıya ne diyeceğim?",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "m3",
+  "who": "MİRA",
+  "text": "Taahhüdümüz kırk madde değil, sprint hedefi. Kalanların sırasını Product Owner olarak sen belirlersin.",
+  "say": "Taahhüdümüz kırk madde değil, sprint hedefi. Kalanların sırasını prodakt ovnır olarak sen belirlersin.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Taahhüdümüz kırk madde değil, sprint hedefi."
+   ],
+   [
+    2.6,
+    "Kalanların sırasını Product Owner olarak sen belirlersin."
+   ]
+  ]
+ },
+ {
+  "id": "m4",
+  "who": "MİRA",
+  "text": "Sprint hedefi sprintin tek amacıdır. Kapsamı geçmiş hız, kapasite ve DoD’ye göre Developer’lar belirler. Yapay zekâ hızı artırır, çıtayı değil.",
+  "say": "Sprint hedefi sprintin tek amacıdır. Kapsamı geçmiş hız, kapasite ve definişın of dan'a göre divelopırlar belirler. Yapay zekâ hızı artırır, çıtayı değil.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Sprint hedefi sprintin tek amacıdır."
+   ],
+   [
+    2.3,
+    "Kapsamı geçmiş hız, kapasite"
+   ],
+   [
+    3.45,
+    "ve DoD’ye göre Developer’lar belirler."
+   ],
+   [
+    6.6,
+    "Yapay zekâ hızı artırır, çıtayı değil."
+   ]
+  ]
+ },
+ {
+  "id": "m5",
+  "who": "MİRA",
+  "text": "Daha fazlası için takipte kalın!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz"
+ }
+]

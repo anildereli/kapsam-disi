@@ -20,6 +20,7 @@ Bu dosya, sohbete ara verip başka bir oturumda devam ederken kaldığımız yer
 | Cum 18 Ara | 04 SMS Gitti mi? Gitti! (test case tasarımı; kullanıcının gerçek olayı) · onaylandı | `telekom/04-sms-gitti-mi/` |
 | Cmt 19 Ara | 05 Sepete Sormadan Koyma (Refinement; sektörsüz, portal sahnesi, yumuşak kamera, 54 sn) · onaylandı | `telekom/05-sepete-sormadan/` |
 | Paz 20 Ara | 06 Retro: Her Şey Harikaydı (Start/Stop/Continue panosu, müdür retroda, sorun: test tanımları habersiz değişiyor, 51,9 sn; kapak 30. sn) · onaylandı · Instagram'da paylaşıldı (terminalden) | `telekom/06-retro-her-sey-harika/` |
+| Pzt 21 Ara | 07 2 Yazılımcıya 40 Story (Sprint Planning; backlog ekranı, yapay zekâ, Kerem'in unutulan izni; 75,8 sn) · onay bekliyor | `telekom/07-kirk-story/` |
 
 Her klasörde şunlar var: `.mp4` (−14 LUFS), `kapak.jpg`, `subtitles_tr.srt` ve `yayin.md` (başlık, açıklama, etiketler, saat).
 
@@ -31,7 +32,7 @@ Her klasörde şunlar var: `.mp4` (−14 LUFS), `kapak.jpg`, `subtitles_tr.srt` 
 
 ## Sıradaki işler
 1. Hesaplar açılınca 01 Davetsiz PO ilk paylaşım olacak. Instagram biyografisine YouTube bağlantısı eklenecek.
-2. Sıradaki konular: "2 Yazılımcıya 40 Story", "Fatura Var, Hizmet Yok", "Defect Kimin?" (`telekom/PLAN.md`). Konuşmada "PO" değil "Product Owner" (SERI kural 15). Hepsi etkinlik kartı, sitcom sesi, Paytone One yazı tipi ve −8% Mira ile hazırlanacak.
+2. Sıradaki konular: "Fatura Var, Hizmet Yok", "Defect Kimin?" (`telekom/PLAN.md`). Konuşmada "PO" değil "Product Owner" (SERI kural 15); "skram" telaffuzu (16); Planning, Daily ve Retro'da yönetici yok (17). Hepsi etkinlik kartı, sitcom sesi, Paytone One yazı tipi ve −8% Mira ile hazırlanacak.
 3. Hafta 2: banka (`banka/PLAN.md`).
 
 ## Teknik

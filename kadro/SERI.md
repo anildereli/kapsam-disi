@@ -25,6 +25,7 @@ Scrum, Agile ve SDLC kavramlarını **öğretmek**. Her video **ders niteliğind
 14. **Dersler genel ve profesyonel:** Mira'nın dersi bölümdeki olayı tekrar etmez (ör. "SMS" demez); konunun genel kuralını **kıdemli bir analistin sektör diliyle** anlatır (kabul kriteri, AS-IS / TO-BE, pozitif / negatif senaryo, ön koşul, beklenen sonuç, etki analizi gibi terimlerle).
 15. **Product Owner:** Konuşmalarda "PO" kısaltması söylenmez; karakterler **"Product Owner"** der (seslendirmede "prodakt ovnır"). Ekrandaki kısa etiketlerde ("HİKMET · Product Owner") de açık hali tercih edilir.
 16. **Telaffuz:** Terimler İngilizce aslına uygun okunur. "Scrum" seslendirmede **"skram"** yazılır (ekranda ve altyazıda "Scrum"). Diğer kalıplar: "start, stap, kontinyu", "kod rivyu", "definişın of dan" (DoD), "rifaynmınt", "bekloğ".
+17. **Ekipte müdür yok:** Agile ekipte hiyerarşi yoktur, yalnızca Scrum ekibi vardır (Product Owner, Scrum Master, Developer'lar). Planning, Daily ve Retro'da yönetici karakter (Tarık Bey vb.) yer almaz. Dışarıdan gelen baskı Product Owner'ın ağzından aktarılır ("yukarıdan talimat geldi"). Review'a paydaşlar katılabilir.
 
 ## Dünya
 - **Telekom şirketi: müşteri.** İnternet (fiber, ADSL), IPTV, uydu TV ve yan ürünler (modem, ek paket, cihaz, statik IP vb.) satan bir telekom şirketi. Bu ürünleri kendi **CRM uygulaması** üzerinden satar ve yönetir.

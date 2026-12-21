@@ -1,0 +1,143 @@
+1
+00:00:00,350 --> 00:00:03,030
+MİRA: Sprint 23 planlamasına hoş geldiniz.
+
+2
+00:00:03,050 --> 00:00:04,630
+MİRA: Product Backlog ekranda.
+
+3
+00:00:04,650 --> 00:00:05,980
+MİRA: Önce sprint hedefini,
+
+4
+00:00:06,000 --> 00:00:08,350
+MİRA: sonra alacağımız maddeleri netleştirelim.
+
+5
+00:00:08,350 --> 00:00:09,880
+HİKMET: Yukarıdan talimat geldi:
+
+6
+00:00:09,900 --> 00:00:12,280
+HİKMET: bu listenin hepsi yılbaşından önce bitecek.
+
+7
+00:00:12,300 --> 00:00:14,446
+HİKMET: Hem artık kodu yapay zekâ yazıyor!
+
+8
+00:00:14,500 --> 00:00:15,400
+ORKUN: Kırk mı?
+
+9
+00:00:15,400 --> 00:00:18,080
+KEREM: Yapay zekâ kodlamayı gerçekten hızlandırıyor.
+
+10
+00:00:18,100 --> 00:00:21,550
+KEREM: Ama review, test ve canlıya çıkış yine aynı özeni istiyor.
+
+11
+00:00:21,550 --> 00:00:24,080
+AYŞE: Test edilmeyen hızlı kod, hızlı gelen defect demek!
+
+12
+00:00:24,100 --> 00:00:26,940
+AYŞE: Bu arada Kerem, sen yarın izne çıkmıyor muydun?
+
+13
+00:00:26,950 --> 00:00:28,230
+KEREM: Evet, iki hafta.
+
+14
+00:00:28,250 --> 00:00:30,640
+KEREM: Kapasite tablosuna kimse yazmamış.
+
+15
+00:00:30,650 --> 00:00:32,394
+ORKUN: Yani… sadece ben.
+
+16
+00:00:33,600 --> 00:00:35,480
+MİRA: Hikmet, Sprint 22 review’ında
+
+17
+00:00:35,500 --> 00:00:37,280
+MİRA: netleşen taleplerimiz bunlar.
+
+18
+00:00:37,300 --> 00:00:39,200
+MİRA: Önceliği hangisine vereceğiz?
+
+19
+00:00:39,200 --> 00:00:40,480
+HİKMET: Yılbaşı yaklaşıyor.
+
+20
+00:00:40,500 --> 00:00:43,030
+HİKMET: Önceliğimiz yılbaşı kampanyasının satışa çıkması
+
+21
+00:00:43,050 --> 00:00:44,500
+HİKMET: ve buna bağlı talepler.
+
+22
+00:00:44,500 --> 00:00:45,780
+MİRA: O zaman sprint hedefimiz:
+
+23
+00:00:45,800 --> 00:00:47,930
+MİRA: yılbaşı kampanyasını satışa açmak.
+
+24
+00:00:47,950 --> 00:00:49,480
+MİRA: Orkun, yapay zekâ desteğiyle
+
+25
+00:00:49,500 --> 00:00:51,800
+MİRA: kapasitene sığan bağlı maddeleri seç.
+
+26
+00:00:51,800 --> 00:00:52,830
+ORKUN: İlk yedi madde.
+
+27
+00:00:52,850 --> 00:00:53,930
+ORKUN: On dokuz puan.
+
+28
+00:00:53,950 --> 00:00:55,109
+ORKUN: Hedefe yeter.
+
+29
+00:00:56,100 --> 00:00:57,700
+HİKMET: Peki yukarıya ne diyeceğim?
+
+30
+00:00:57,700 --> 00:01:00,280
+MİRA: Taahhüdümüz kırk madde değil, sprint hedefi.
+
+31
+00:01:00,300 --> 00:01:03,636
+MİRA: Kalanların sırasını Product Owner olarak sen belirlersin.
+
+32
+00:01:03,850 --> 00:01:06,130
+MİRA: Sprint hedefi sprintin tek amacıdır.
+
+33
+00:01:06,150 --> 00:01:07,280
+MİRA: Kapsamı geçmiş hız, kapasite
+
+34
+00:01:07,300 --> 00:01:10,430
+MİRA: ve DoD’ye göre Developer’lar belirler.
+
+35
+00:01:10,450 --> 00:01:13,051
+MİRA: Yapay zekâ hızı artırır, çıtayı değil.
+
+36
+00:01:13,200 --> 00:01:15,778
+MİRA: Daha fazlası için takipte kalın!
