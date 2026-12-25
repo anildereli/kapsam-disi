@@ -1,0 +1,285 @@
+[
+ {
+  "id": "m0",
+  "who": "MİRA",
+  "text": "Herkese merhaba. Saat 17:52, kısa tutalım. Tek gündem: yılbaşı kampanyası canlıya ne zaman çıkacak?",
+  "say": "Herkese merhaba. Saat on yedi elli iki. Kısa tutalım. Tek gündem: yılbaşı kampanyası canlıya ne zaman çıkacak?",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Herkese merhaba. Saat 17:52, kısa tutalım."
+   ],
+   [
+    3.84,
+    "Tek gündem: yılbaşı kampanyası canlıya ne zaman çıkacak?"
+   ]
+  ]
+ },
+ {
+  "id": "h1",
+  "who": "HİKMET",
+  "text": "Kampanya pazartesi öğlen başlıyor. Yukarıdan talimat geldi: sürpriz olmasın, kod bu akşam canlıda olsun!",
+  "say": "Kampanya pazartesi öğlen başlıyor. Yukarıdan talimat geldi. Sürpriz olmasın, kod bu akşam canlıda olsun!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz",
+  "subs": [
+   [
+    0,
+    "Kampanya pazartesi öğlen başlıyor."
+   ],
+   [
+    2.02,
+    "Yukarıdan talimat geldi:"
+   ],
+   [
+    3.57,
+    "sürpriz olmasın, kod bu akşam canlıda olsun!"
+   ]
+  ]
+ },
+ {
+  "id": "o1",
+  "who": "ORKUN",
+  "text": "Paket hazır. 17:58'de basarım, 18:00'de servisteyim.",
+  "say": "Paket hazır. On yedi elli sekizde basarım. Altıda servisteyim.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz",
+  "subs": [
+   [
+    0,
+    "Paket hazır. 17:58'de basarım,"
+   ],
+   [
+    2.63,
+    "18:00'de servisteyim."
+   ]
+  ]
+ },
+ {
+  "id": "a1",
+  "who": "AYŞE",
+  "text": "Regresyonun yarısı koştu. Ödeme adımının yük testi daha başlamadı bile!",
+  "say": "Regresyonun yarısı koştu. Ödeme adımının yük testi daha başlamadı bile!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+12%",
+  "pitch": "-20Hz",
+  "subs": [
+   [
+    0,
+    "Regresyonun yarısı koştu."
+   ],
+   [
+    1.56,
+    "Ödeme adımının yük testi daha başlamadı bile!"
+   ]
+  ]
+ },
+ {
+  "id": "m1",
+  "who": "MİRA",
+  "text": "Peki hafta sonu bir sorun çıkarsa kim bakacak? Geri dönüş planımız ne?",
+  "say": "Peki hafta sonu bir sorun çıkarsa kim bakacak? Geri dönüş planımız ne?",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Peki hafta sonu bir sorun çıkarsa kim bakacak?"
+   ],
+   [
+    2.63,
+    "Geri dönüş planımız ne?"
+   ]
+  ]
+ },
+ {
+  "id": "o2",
+  "who": "ORKUN",
+  "text": "Kerem izinde… Plan… ileri!",
+  "say": "Kerem izinde... Plan... ileri!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz"
+ },
+ {
+  "id": "o3",
+  "who": "ORKUN",
+  "text": "Alo? Ödeme mi çalışmıyor?",
+  "say": "Alo? Ödeme mi çalışmıyor?",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz"
+ },
+ {
+  "id": "h2",
+  "who": "HİKMET",
+  "text": "Tamam ama yukarıya pazartesi sorun çıkmayacağını nasıl anlatacağım?",
+  "say": "Tamam ama yukarıya pazartesi sorun çıkmayacağını nasıl anlatacağım?",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz",
+  "subs": [
+   [
+    0,
+    "Tamam ama yukarıya"
+   ],
+   [
+    0.95,
+    "pazartesi sorun çıkmayacağını nasıl anlatacağım?"
+   ]
+  ]
+ },
+ {
+  "id": "m2",
+  "who": "MİRA",
+  "text": "Kalan testler pazartesi sabah bitiyor. Kodu ekip başındayken alıyoruz. Kampanya kodu feature flag kapalıyken canlıya gidiyor, öğlen açıyoruz.",
+  "say": "Kalan testler pazartesi sabah bitiyor. Kodu ekip başındayken alıyoruz. Kampanya kodu fiçır fleg kapalıyken canlıya gidiyor. Öğlen açıyoruz.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Kalan testler pazartesi sabah bitiyor."
+   ],
+   [
+    2.25,
+    "Kodu ekip başındayken alıyoruz."
+   ],
+   [
+    4.22,
+    "Kampanya kodu feature flag kapalıyken canlıya gidiyor,"
+   ],
+   [
+    7.16,
+    "öğlen açıyoruz."
+   ]
+  ]
+ },
+ {
+  "id": "h3",
+  "who": "HİKMET",
+  "text": "Feature flag ne demek?",
+  "say": "Fiçır fleg ne demek?",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "m3",
+  "who": "MİRA",
+  "text": "Kodun içindeki bir aç-kapa parametresi. Yeniden deploy etmeden özelliği açar ya da kapatırız.",
+  "say": "Kodun içindeki bir aç kapa parametresi. Yeniden diploy etmeden özelliği açar ya da kapatırız.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Kodun içindeki bir aç-kapa parametresi."
+   ],
+   [
+    2.11,
+    "Yeniden deploy etmeden özelliği açar ya da kapatırız."
+   ]
+  ]
+ },
+ {
+  "id": "o4",
+  "who": "ORKUN",
+  "text": "Ya açınca sorun çıkarsa?",
+  "say": "Ya açınca sorun çıkarsa?",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz"
+ },
+ {
+  "id": "m4",
+  "who": "MİRA",
+  "text": "Flag'i kapatırız, satış eski akışla sürer. İzleme panosu ve nöbet listesi de hazır.",
+  "say": "Fleg'i kapatırız. Satış eski akışla sürer. İzleme panosu ve nöbet listesi de hazır.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Flag'i kapatırız, satış eski akışla sürer."
+   ],
+   [
+    2.94,
+    "İzleme panosu ve nöbet listesi de hazır."
+   ]
+  ]
+ },
+ {
+  "id": "a2",
+  "who": "AYŞE",
+  "text": "Cuma akşamı deploy yok, pazartesi sabah tam ekip var. Buna varım!",
+  "say": "Cuma akşamı diploy yok. Pazartesi sabah tam ekip var. Buna varım!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+12%",
+  "pitch": "-20Hz",
+  "subs": [
+   [
+    0,
+    "Cuma akşamı deploy yok, pazartesi sabah tam ekip var."
+   ],
+   [
+    3.25,
+    "Buna varım!"
+   ]
+  ]
+ },
+ {
+  "id": "o5",
+  "who": "ORKUN",
+  "text": "O zaman… iyi hafta sonları!",
+  "say": "O zaman... iyi hafta sonları!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz"
+ },
+ {
+  "id": "m5",
+  "who": "MİRA",
+  "text": "Sorun cuma değil, riskli deploy'dur. Küçük ve sık deploy et, feature flag ile kodun çıkışını özelliğin açılışından ayır. Geri dönüş planı, izleme ve nöbet olmadan canlıya çıkma.",
+  "say": "Sorun cuma değil, riskli diploydur. Küçük ve sık diploy et. Fiçır fleg ile kodun çıkışını özelliğin açılışından ayır. Geri dönüş planı, izleme ve nöbet olmadan canlıya çıkma.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Sorun cuma değil, riskli deploy'dur."
+   ],
+   [
+    2.11,
+    "Küçük ve sık deploy et,"
+   ],
+   [
+    3.73,
+    "feature flag ile kodun çıkışını özelliğin açılışından ayır."
+   ],
+   [
+    6.89,
+    "Geri dönüş planı, izleme ve nöbet olmadan canlıya çıkma."
+   ]
+  ]
+ },
+ {
+  "id": "m6",
+  "who": "MİRA",
+  "text": "Daha fazlası için takipte kalın!",
+  "say": "Daha fazlası için takipte kalın!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz"
+ }
+]

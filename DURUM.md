@@ -21,6 +21,7 @@ Bu dosya, sohbete ara verip başka bir oturumda devam ederken kaldığımız yer
 | Cmt 19 Ara | 05 Sepete Sormadan Koyma (Refinement; sektörsüz, portal sahnesi, yumuşak kamera, 54 sn) · onaylandı | `telekom/05-sepete-sormadan/` |
 | Paz 20 Ara | 06 Retro: Her Şey Harikaydı (Start/Stop/Continue panosu, müdür retroda, sorun: test tanımları habersiz değişiyor, 51,9 sn; kapak 30. sn) · onaylandı · Instagram'da paylaşıldı (terminalden) | `telekom/06-retro-her-sey-harika/` |
 | Pzt 21 Ara | 07 2 Yazılımcıya 40 Story (Sprint Planning; backlog ekranı, yapay zekâ, Kerem'in unutulan izni; 75,8 sn) · onaylandı · Instagram'da paylaşılacak (terminalden) | `telekom/07-kirk-story/` |
+| Cum 25 Ara | 08 Cuma 17:58 Deploy (canlıya çıkış toplantısı; feature flag, olası gelecek sahnesi, Kerem izinde; 84,6 sn; kapak 17,9. sn) · onay bekliyor | `telekom/08-cuma-deploy/` |
 
 Her klasörde şunlar var: `.mp4` (−14 LUFS), `kapak.jpg`, `subtitles_tr.srt` ve `yayin.md` (başlık, açıklama, etiketler, saat).
 

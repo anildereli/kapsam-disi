@@ -1,0 +1,13 @@
+Kapsam Dışı · Yazılım Mizahı — Telekom 03: Demo Değil, Review — asset sources & licenses
+
+Music        Original score, synthesized in code (music/score.py, numpy). No samples.
+Sound FX     Synthesized in code (mix.py + Lemo-Opuscar core/audio/sfx.py). No samples.
+Audience     Laughs, "oooh" and applause synthesized in code (crowd.py: glottal pulse trains through vowel formants). No samples, no recorded people.
+Voices       Microsoft Edge neural text-to-speech via the edge-tts client: tr-TR-EmelNeural (Mira, Ayşe), tr-TR-AhmetNeural (Erol, Cenk, Hikmet).
+             Use of the generated speech is subject to Microsoft's terms for this service — check them before commercial use.
+Fonts        Baloo 2 (Ek Type), Paytone One (Vernon Adams), VT323 (Peter Hull) — Google Fonts, SIL Open Font License 1.1.
+             Files in fonts/ are the unmodified latin + latin-ext subsets served by fonts.gstatic.com.
+Artwork      All characters, creatures, props and backgrounds drawn procedurally in code (toon.js / chars.js / cast2.js / mira.js / worlds.js).
+Code         Drawing engine, instruments and foley adapted from the Lemo-Opuscar "Sci-Fi Sitcom Toon" demo code (MIT License; notice in LICENSE-code-MIT.txt, applies to the adapted source files only, not to the film).
+Story        Original. The characters (Mira, Kerem, Ayşe, Hikmet, Erol, Cenk), the channel name "Kapsam Dışı · Yazılım Mizahı", the team name "Kapsam Dışı Agile" and the companies "telekom şirketi", "yazılım şirketi" and "Z" are fictional and original; no characters, names, catchphrases or logos
+             from any existing show are used.

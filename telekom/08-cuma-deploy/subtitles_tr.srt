@@ -1,0 +1,131 @@
+1
+00:00:00,350 --> 00:00:04,170
+MİRA: Herkese merhaba. Saat 17:52, kısa tutalım.
+
+2
+00:00:04,190 --> 00:00:07,817
+MİRA: Tek gündem: yılbaşı kampanyası canlıya ne zaman çıkacak?
+
+3
+00:00:07,950 --> 00:00:09,950
+HİKMET: Kampanya pazartesi öğlen başlıyor.
+
+4
+00:00:09,970 --> 00:00:11,500
+HİKMET: Yukarıdan talimat geldi:
+
+5
+00:00:11,520 --> 00:00:14,525
+HİKMET: sürpriz olmasın, kod bu akşam canlıda olsun!
+
+6
+00:00:14,600 --> 00:00:17,210
+ORKUN: Paket hazır. 17:58'de basarım,
+
+7
+00:00:17,230 --> 00:00:18,885
+ORKUN: 18:00'de servisteyim.
+
+8
+00:00:19,500 --> 00:00:21,040
+AYŞE: Regresyonun yarısı koştu.
+
+9
+00:00:21,060 --> 00:00:23,672
+AYŞE: Ödeme adımının yük testi daha başlamadı bile!
+
+10
+00:00:23,900 --> 00:00:26,510
+MİRA: Peki hafta sonu bir sorun çıkarsa kim bakacak?
+
+11
+00:00:26,530 --> 00:00:28,237
+MİRA: Geri dönüş planımız ne?
+
+12
+00:00:28,300 --> 00:00:30,544
+ORKUN: Kerem izinde… Plan… ileri!
+
+13
+00:00:32,100 --> 00:00:34,289
+ORKUN: Alo? Ödeme mi çalışmıyor?
+
+14
+00:00:35,600 --> 00:00:36,530
+HİKMET: Tamam ama yukarıya
+
+15
+00:00:36,550 --> 00:00:39,238
+HİKMET: pazartesi sorun çıkmayacağını nasıl anlatacağım?
+
+16
+00:00:39,300 --> 00:00:41,530
+MİRA: Kalan testler pazartesi sabah bitiyor.
+
+17
+00:00:41,550 --> 00:00:43,500
+MİRA: Kodu ekip başındayken alıyoruz.
+
+18
+00:00:43,520 --> 00:00:46,440
+MİRA: Kampanya kodu feature flag kapalıyken canlıya gidiyor,
+
+19
+00:00:46,460 --> 00:00:47,848
+MİRA: öğlen açıyoruz.
+
+20
+00:00:47,950 --> 00:00:49,400
+HİKMET: Feature flag ne demek?
+
+21
+00:00:49,400 --> 00:00:51,490
+MİRA: Kodun içindeki bir aç-kapa parametresi.
+
+22
+00:00:51,510 --> 00:00:54,855
+MİRA: Yeniden deploy etmeden özelliği açar ya da kapatırız.
+
+23
+00:00:54,950 --> 00:00:56,850
+ORKUN: Ya açınca sorun çıkarsa?
+
+24
+00:00:56,850 --> 00:00:59,770
+MİRA: Flag'i kapatırız, satış eski akışla sürer.
+
+25
+00:00:59,790 --> 00:01:02,477
+MİRA: İzleme panosu ve nöbet listesi de hazır.
+
+26
+00:01:02,550 --> 00:01:05,780
+AYŞE: Cuma akşamı deploy yok, pazartesi sabah tam ekip var.
+
+27
+00:01:05,800 --> 00:01:06,769
+AYŞE: Buna varım!
+
+28
+00:01:07,000 --> 00:01:09,300
+ORKUN: O zaman… iyi hafta sonları!
+
+29
+00:01:10,350 --> 00:01:12,440
+MİRA: Sorun cuma değil, riskli deploy'dur.
+
+30
+00:01:12,460 --> 00:01:14,060
+MİRA: Küçük ve sık deploy et,
+
+31
+00:01:14,080 --> 00:01:17,220
+MİRA: feature flag ile kodun çıkışını özelliğin açılışından ayır.
+
+32
+00:01:17,240 --> 00:01:20,820
+MİRA: Geri dönüş planı, izleme ve nöbet olmadan canlıya çıkma.
+
+33
+00:01:21,400 --> 00:01:23,978
+MİRA: Daha fazlası için takipte kalın!
