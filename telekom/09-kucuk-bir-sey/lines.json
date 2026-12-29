@@ -47,7 +47,7 @@
   "text": "Küçükse… olur.",
   "say": "Küçükse... olur.",
   "voice": "tr-TR-AhmetNeural",
-  "rate": "+4%",
+  "rate": "+14%",
   "pitch": "-2Hz"
  },
  {
@@ -115,15 +115,15 @@
   "text": "Bunların hiçbiri test planımda yok. Kabul kriterleri de yazılmamış!",
   "say": "Bunların hiçbiri test planımda yok. Kabul kriterleri de yazılmamış!",
   "voice": "tr-TR-EmelNeural",
-  "rate": "+12%",
+  "rate": "+18%",
   "pitch": "-20Hz",
   "subs": [
    [
-    0,
+    0.0,
     "Bunların hiçbiri test planımda yok."
    ],
    [
-    1.88,
+    1.79,
     "Kabul kriterleri de yazılmamış!"
    ]
   ]
@@ -134,15 +134,15 @@
   "text": "Hepsini \"küçük\" diye aldım. Şimdi on iki madde var, yazılımcı tek kişi.",
   "say": "Hepsini küçük diye aldım. Şimdi on iki madde var. Yazılımcı tek kişi.",
   "voice": "tr-TR-AhmetNeural",
-  "rate": "+4%",
+  "rate": "+14%",
   "pitch": "-2Hz",
   "subs": [
    [
-    0,
+    0.0,
     "Hepsini \"küçük\" diye aldım."
    ],
    [
-    1.53,
+    1.42,
     "Şimdi on iki madde var, yazılımcı tek kişi."
    ]
   ]
@@ -213,15 +213,15 @@
   "text": "İki puan. Ama sprintte yer yok, bir madde çıkmalı.",
   "say": "İki puan. Ama sprintte yer yok. Bir madde çıkmalı.",
   "voice": "tr-TR-AhmetNeural",
-  "rate": "+4%",
+  "rate": "+14%",
   "pitch": "-2Hz",
   "subs": [
    [
-    0,
+    0.0,
     "İki puan."
    ],
    [
-    0.7,
+    0.65,
     "Ama sprintte yer yok, bir madde çıkmalı."
    ]
   ]
@@ -297,7 +297,7 @@
   "text": "Product Backlog'a!",
   "say": "Prodakt bekloğ'a!",
   "voice": "tr-TR-AhmetNeural",
-  "rate": "+4%",
+  "rate": "+14%",
   "pitch": "-2Hz",
   "sub": "Product Backlog'a!",
   "subRole": "ORKUN + AYŞE"
@@ -308,7 +308,7 @@
   "text": "Product Backlog'a!",
   "say": "Prodakt bekloğ'a!",
   "voice": "tr-TR-EmelNeural",
-  "rate": "+12%",
+  "rate": "+18%",
   "pitch": "-20Hz",
   "burn": false
  },

@@ -1,6 +1,6 @@
 # Yayın paketi · 09: Küçük Bir Şey
 **Kanal:** Kapsam Dışı · Yazılım Mizahı · **Seri:** bölümde şirket ya da sektör adı geçmiyor; toplantıda yalnızca Scrum ekibi var (kural 17)
-**Dosyalar:** `kucuk-bir-sey.mp4` (93,9 sn, 1080×1920) · `kapak.jpg` · `subtitles_tr.srt`
+**Dosyalar:** `kucuk-bir-sey.mp4` (93,0 sn, 1080×1920) · `kapak.jpg` · `subtitles_tr.srt`
 **Ders:** Kapsam nasıl korunur? Kapsam sessizce değil görünür değişir; yeni istek Product Backlog'a girer, tahmin edilir, Product Owner sıralar; sprint içinde hedef korunur, kapsam Product Owner ile al-ver yapılır; sözleşmede yoksa Change Request ile etki, süre, maliyet ve onay çıkarılır (Scrum Guide 2020 · BABOK v3 · PMBOK değişiklik kontrolü)
 **Bağlantı:** Not Defteri serisindeki "Terim #001 · Scope Creep" videosunun sahnelenmiş hâli
 
@@ -37,7 +37,7 @@ scope creep, kapsam kayması, küçük bir şey, change request, değişiklik ta
 
 **Ayarlar:**
 - Altyazı: `subtitles_tr.srt` dosyasını Türkçe altyazı olarak yükle.
-- Kapak: dev "küçük bir şey" balonu karesi (≈37,6. sn). Kapak görseli yükleme seçeneği çıkarsa `kapak.jpg`'yi yükle.
+- Kapak: dev "küçük bir şey" balonu karesi (≈37,0. sn). Kapak görseli yükleme seçeneği çıkarsa `kapak.jpg`'yi yükle.
 - Çocuklar için yapılmadı: **Hayır**.
 
 ---
