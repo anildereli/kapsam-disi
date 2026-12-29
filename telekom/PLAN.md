@@ -12,7 +12,7 @@ Müşteri tarafı: Hikmet (PO), Füsun Hanım (Pazarlama Direktörü), Ceren (Pa
 | 06 | `06-retro-her-sey-harika/` (Paz 20) | onaylandı · sektörsüz |
 | 07 | `07-kirk-story/` (Pzt 21) | onaylandı · sektörsüz |
 | 08 | `08-cuma-deploy/` (Cum 25) | onaylandı · sektörsüz |
-| 09 | … | sırada |
+| 09 | `09-kucuk-bir-sey/` (Sal 29) | onay bekliyor · sektörsüz · Terim #001 eşi |
 
 ## Bölümler · "Yılbaşı sprinti"
 Hikâye takvimi gerçek sprinte göre ilerler: Sprint 21 son günleri → Review ve Retro → Sprint 22 Planning. Pzt 14'te pilot bölüm "Davetsiz PO" (Daily Scrum) yayınlanır.

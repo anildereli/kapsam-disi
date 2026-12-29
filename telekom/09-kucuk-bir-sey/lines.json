@@ -1,0 +1,351 @@
+[
+ {
+  "id": "m0",
+  "who": "MİRA",
+  "text": "Refinement'a hoş geldiniz. Önce sprint panosuna bakalım, sonra yeni maddeleri netleştirelim.",
+  "say": "Rifaynmınt'a hoş geldiniz. Önce sprint panosuna bakalım, sonra yeni maddeleri netleştirelim.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Refinement'a hoş geldiniz."
+   ],
+   [
+    1.74,
+    "Önce sprint panosuna bakalım,"
+   ],
+   [
+    3.47,
+    "sonra yeni maddeleri netleştirelim."
+   ]
+  ]
+ },
+ {
+  "id": "h1",
+  "who": "HİKMET",
+  "text": "Kampanya canlıda, satışlar harika! Küçük bir şey: ana sayfaya bir geri sayım ekleyelim.",
+  "say": "Kampanya canlıda, satışlar harika! Küçük bir şey: ana sayfaya bir geri sayım ekleyelim.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz",
+  "subs": [
+   [
+    0,
+    "Kampanya canlıda, satışlar harika!"
+   ],
+   [
+    2.22,
+    "Küçük bir şey: ana sayfaya bir geri sayım ekleyelim."
+   ]
+  ]
+ },
+ {
+  "id": "o1",
+  "who": "ORKUN",
+  "text": "Küçükse… olur.",
+  "say": "Küçükse... olur.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz"
+ },
+ {
+  "id": "m1",
+  "who": "MİRA",
+  "text": "Bir saniye. Bu hafta kaç tane \"küçük bir şey\" geldi, birlikte sayalım mı?",
+  "say": "Bir saniye. Bu hafta kaç tane küçük bir şey geldi, birlikte sayalım mı?",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Bir saniye."
+   ],
+   [
+    0.96,
+    "Bu hafta kaç tane \"küçük bir şey\" geldi,"
+   ],
+   [
+    3.15,
+    "birlikte sayalım mı?"
+   ]
+  ]
+ },
+ {
+  "id": "c1",
+  "who": "HİKMET",
+  "text": "Küçük bir şey: kampanya mobilde de düzgün görünsün.",
+  "say": "Küçük bir şey: kampanya mobilde de düzgün görünsün.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "c2",
+  "who": "HİKMET",
+  "text": "Küçük bir şey: kupon kodu alanı.",
+  "say": "Küçük bir şey: kupon kodu alanı.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "c3",
+  "who": "HİKMET",
+  "text": "Küçük bir şey: satın alana SMS gitsin.",
+  "say": "Küçük bir şey: satın alana es em es gitsin.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "c4",
+  "who": "HİKMET",
+  "text": "Küçük bir şey: satış raporu Excel'e aktarılsın.",
+  "say": "Küçük bir şey: satış raporu eksel'e aktarılsın.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "a1",
+  "who": "AYŞE",
+  "text": "Bunların hiçbiri test planımda yok. Kabul kriterleri de yazılmamış!",
+  "say": "Bunların hiçbiri test planımda yok. Kabul kriterleri de yazılmamış!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+12%",
+  "pitch": "-20Hz",
+  "subs": [
+   [
+    0,
+    "Bunların hiçbiri test planımda yok."
+   ],
+   [
+    1.88,
+    "Kabul kriterleri de yazılmamış!"
+   ]
+  ]
+ },
+ {
+  "id": "o2",
+  "who": "ORKUN",
+  "text": "Hepsini \"küçük\" diye aldım. Şimdi on iki madde var, yazılımcı tek kişi.",
+  "say": "Hepsini küçük diye aldım. Şimdi on iki madde var. Yazılımcı tek kişi.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz",
+  "subs": [
+   [
+    0,
+    "Hepsini \"küçük\" diye aldım."
+   ],
+   [
+    1.53,
+    "Şimdi on iki madde var, yazılımcı tek kişi."
+   ]
+  ]
+ },
+ {
+  "id": "h2",
+  "who": "HİKMET",
+  "text": "Ama hepsi beş dakikalık işler!",
+  "say": "Ama hepsi beş dakikalık işler!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "m2",
+  "who": "MİRA",
+  "text": "Beş dakika tahmin değil, umut. Hiçbirine puan verilmedi, etkisine de bakılmadı.",
+  "say": "Beş dakika tahmin değil, umut. Hiçbirine puan verilmedi, etkisine de bakılmadı.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Beş dakika tahmin değil, umut."
+   ],
+   [
+    1.91,
+    "Hiçbirine puan verilmedi, etkisine de bakılmadı."
+   ]
+  ]
+ },
+ {
+  "id": "h3",
+  "who": "HİKMET",
+  "text": "Peki ne yapacağız, hepsini çöpe mi atacağız?",
+  "say": "Peki ne yapacağız, hepsini çöpe mi atacağız?",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "m3",
+  "who": "MİRA",
+  "text": "Hayır. Önce sprint hedefine bakalım. Mobil görünüm kampanyanın satışına doğrudan hizmet ediyor. Orkun, kaç puan?",
+  "say": "Hayır. Önce sprint hedefine bakalım. Mobil görünüm kampanyanın satışına doğrudan hizmet ediyor. Orkun, kaç puan?",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Hayır. Önce sprint hedefine bakalım."
+   ],
+   [
+    2.34,
+    "Mobil görünüm kampanyanın satışına doğrudan hizmet ediyor."
+   ],
+   [
+    5.52,
+    "Orkun, kaç puan?"
+   ]
+  ]
+ },
+ {
+  "id": "o3",
+  "who": "ORKUN",
+  "text": "İki puan. Ama sprintte yer yok, bir madde çıkmalı.",
+  "say": "İki puan. Ama sprintte yer yok. Bir madde çıkmalı.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz",
+  "subs": [
+   [
+    0,
+    "İki puan."
+   ],
+   [
+    0.7,
+    "Ama sprintte yer yok, bir madde çıkmalı."
+   ]
+  ]
+ },
+ {
+  "id": "h4",
+  "who": "HİKMET",
+  "text": "Satış alarmı bir sprint bekleyebilir. Onu çıkaralım.",
+  "say": "Satış alarmı bir sprint bekleyebilir. Onu çıkaralım.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "m4",
+  "who": "MİRA",
+  "text": "Geri sayım, kupon ve SMS Product Backlog'a giriyor. Refinement'ta tahmin ederiz, sırasını sen belirlersin.",
+  "say": "Geri sayım, kupon ve es em es prodakt bekloğ'a giriyor. Rifaynmınt'ta tahmin ederiz. Sırasını sen belirlersin.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Geri sayım, kupon ve SMS Product Backlog'a giriyor."
+   ],
+   [
+    3.21,
+    "Refinement'ta tahmin ederiz, sırasını sen belirlersin."
+   ]
+  ]
+ },
+ {
+  "id": "h5",
+  "who": "HİKMET",
+  "text": "Excel raporu sözleşmede yoktu ama…",
+  "say": "Eksel raporu sözleşmede yoktu ama...",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "m5",
+  "who": "MİRA",
+  "text": "O zaman Change Request açıyoruz. Etkisi, süresi ve maliyeti çıkınca birlikte karar veririz.",
+  "say": "O zaman çeync rikuest açıyoruz. Etkisi, süresi ve maliyeti çıkınca birlikte karar veririz.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "O zaman Change Request açıyoruz."
+   ],
+   [
+    1.91,
+    "Etkisi, süresi ve maliyeti çıkınca birlikte karar veririz."
+   ]
+  ]
+ },
+ {
+  "id": "h6",
+  "who": "HİKMET",
+  "text": "Anlaştık. Peki… küçük bir şey daha soracaktım.",
+  "say": "Anlaştık. Peki... küçük bir şey daha soracaktım.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "o4",
+  "who": "ORKUN",
+  "text": "Product Backlog'a!",
+  "say": "Prodakt bekloğ'a!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+4%",
+  "pitch": "-2Hz",
+  "sub": "Product Backlog'a!",
+  "subRole": "ORKUN + AYŞE"
+ },
+ {
+  "id": "a2",
+  "who": "AYŞE",
+  "text": "Product Backlog'a!",
+  "say": "Prodakt bekloğ'a!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+12%",
+  "pitch": "-20Hz",
+  "burn": false
+ },
+ {
+  "id": "m6",
+  "who": "MİRA",
+  "text": "Kapsam sessizce değil, görünür değişir. Yeni istek Product Backlog'a girer, tahmin edilir, Product Owner sıralar. Sözleşmede yoksa Change Request ile etkisi çıkarılır.",
+  "say": "Kapsam sessizce değil, görünür değişir. Yeni istek prodakt bekloğ'a girer, tahmin edilir, prodakt ovnır sıralar. Sözleşmede yoksa çeync rikuest ile etkisi çıkarılır.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Kapsam sessizce değil, görünür değişir."
+   ],
+   [
+    2.27,
+    "Yeni istek Product Backlog'a girer,"
+   ],
+   [
+    4.3,
+    "tahmin edilir, Product Owner sıralar."
+   ],
+   [
+    6.55,
+    "Sözleşmede yoksa Change Request ile etkisi çıkarılır."
+   ]
+  ]
+ },
+ {
+  "id": "m7",
+  "who": "MİRA",
+  "text": "Daha fazlası için takipte kalın!",
+  "say": "Daha fazlası için takipte kalın!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz"
+ }
+]
