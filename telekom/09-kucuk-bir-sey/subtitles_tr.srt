@@ -35,121 +35,121 @@ MİRA: Bu hafta kaç tane "küçük bir şey" geldi,
 MİRA: birlikte sayalım mı?
 
 10
-00:00:17,600 --> 00:00:20,550
+00:00:17,600 --> 00:00:20,450
 HİKMET: Küçük bir şey: kampanya mobilde de düzgün görünsün.
 
 11
-00:00:20,550 --> 00:00:22,550
+00:00:20,450 --> 00:00:22,000
 HİKMET: Küçük bir şey: kupon kodu alanı.
 
 12
-00:00:22,550 --> 00:00:25,200
+00:00:22,000 --> 00:00:23,800
 HİKMET: Küçük bir şey: satın alana SMS gitsin.
 
 13
-00:00:25,200 --> 00:00:28,200
+00:00:23,800 --> 00:00:25,900
 HİKMET: Küçük bir şey: satış raporu Excel'e aktarılsın.
 
 14
-00:00:28,200 --> 00:00:30,060
+00:00:25,900 --> 00:00:27,760
 AYŞE: Bunların hiçbiri test planımda yok.
 
 15
-00:00:30,080 --> 00:00:32,128
+00:00:27,780 --> 00:00:29,828
 AYŞE: Kabul kriterleri de yazılmamış!
 
 16
-00:00:32,400 --> 00:00:33,910
+00:00:30,100 --> 00:00:31,610
 ORKUN: Hepsini "küçük" diye aldım.
 
 17
-00:00:33,930 --> 00:00:37,189
+00:00:31,630 --> 00:00:34,889
 ORKUN: Şimdi on iki madde var, yazılımcı tek kişi.
 
 18
-00:00:38,500 --> 00:00:40,400
+00:00:36,200 --> 00:00:38,100
 HİKMET: Ama hepsi beş dakikalık işler!
 
 19
-00:00:40,400 --> 00:00:42,290
+00:00:38,100 --> 00:00:39,990
 MİRA: Beş dakika tahmin değil, umut.
 
 20
-00:00:42,310 --> 00:00:45,382
+00:00:40,010 --> 00:00:43,082
 MİRA: Hiçbirine puan verilmedi, etkisine de bakılmadı.
 
 21
-00:00:45,400 --> 00:00:48,200
+00:00:43,100 --> 00:00:45,900
 HİKMET: Peki ne yapacağız, hepsini çöpe mi atacağız?
 
 22
-00:00:48,200 --> 00:00:50,520
+00:00:45,900 --> 00:00:48,220
 MİRA: Hayır. Önce sprint hedefine bakalım.
 
 23
-00:00:50,540 --> 00:00:53,700
+00:00:48,240 --> 00:00:51,400
 MİRA: Mobil görünüm kampanyanın satışına doğrudan hizmet ediyor.
 
 24
-00:00:53,720 --> 00:00:55,200
+00:00:51,420 --> 00:00:52,900
 MİRA: Orkun, kaç puan?
 
 25
-00:00:55,200 --> 00:00:55,880
+00:00:52,900 --> 00:00:53,580
 ORKUN: İki puan.
 
 26
-00:00:55,900 --> 00:00:58,664
+00:00:53,600 --> 00:00:56,364
 ORKUN: Ama sprintte yer yok, bir madde çıkmalı.
 
 27
-00:00:58,700 --> 00:01:01,900
+00:00:56,400 --> 00:00:59,600
 HİKMET: Satış alarmı bir sprint bekleyebilir. Onu çıkaralım.
 
 28
-00:01:01,900 --> 00:01:05,090
+00:00:59,600 --> 00:01:02,790
 MİRA: Geri sayım, kupon ve SMS Product Backlog'a giriyor.
 
 29
-00:01:05,110 --> 00:01:08,900
+00:01:02,810 --> 00:01:06,600
 MİRA: Refinement'ta tahmin ederiz, sırasını sen belirlersin.
 
 30
-00:01:08,900 --> 00:01:11,100
+00:01:06,600 --> 00:01:08,800
 HİKMET: Excel raporu sözleşmede yoktu ama…
 
 31
-00:01:11,100 --> 00:01:12,990
+00:01:08,800 --> 00:01:10,690
 MİRA: O zaman Change Request açıyoruz.
 
 32
-00:01:13,010 --> 00:01:16,639
+00:01:10,710 --> 00:01:14,339
 MİRA: Etkisi, süresi ve maliyeti çıkınca birlikte karar veririz.
 
 33
-00:01:16,800 --> 00:01:19,800
+00:01:14,500 --> 00:01:17,500
 HİKMET: Anlaştık. Peki… küçük bir şey daha soracaktım.
 
 34
-00:01:19,800 --> 00:01:21,600
+00:01:17,500 --> 00:01:19,300
 ORKUN + AYŞE: Product Backlog'a!
 
 35
-00:01:21,900 --> 00:01:24,150
+00:01:19,600 --> 00:01:21,850
 MİRA: Kapsam sessizce değil, görünür değişir.
 
 36
-00:01:24,170 --> 00:01:26,180
+00:01:21,870 --> 00:01:23,880
 MİRA: Yeni istek Product Backlog'a girer,
 
 37
-00:01:26,200 --> 00:01:28,430
+00:01:23,900 --> 00:01:26,130
 MİRA: tahmin edilir, Product Owner sıralar.
 
 38
-00:01:28,450 --> 00:01:31,800
+00:01:26,150 --> 00:01:29,500
 MİRA: Sözleşmede yoksa Change Request ile etkisi çıkarılır.
 
 39
-00:01:32,300 --> 00:01:34,878
+00:01:30,000 --> 00:01:32,578
 MİRA: Daha fazlası için takipte kalın!

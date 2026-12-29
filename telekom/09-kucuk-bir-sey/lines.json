@@ -88,7 +88,7 @@
   "text": "Küçük bir şey: kupon kodu alanı.",
   "say": "Küçük bir şey: kupon kodu alanı.",
   "voice": "tr-TR-AhmetNeural",
-  "rate": "+16%",
+  "rate": "+40%",
   "pitch": "+6Hz"
  },
  {
@@ -97,7 +97,7 @@
   "text": "Küçük bir şey: satın alana SMS gitsin.",
   "say": "Küçük bir şey: satın alana es em es gitsin.",
   "voice": "tr-TR-AhmetNeural",
-  "rate": "+16%",
+  "rate": "+65%",
   "pitch": "+6Hz"
  },
  {
@@ -106,7 +106,7 @@
   "text": "Küçük bir şey: satış raporu Excel'e aktarılsın.",
   "say": "Küçük bir şey: satış raporu eksel'e aktarılsın.",
   "voice": "tr-TR-AhmetNeural",
-  "rate": "+16%",
+  "rate": "+90%",
   "pitch": "+6Hz"
  },
  {

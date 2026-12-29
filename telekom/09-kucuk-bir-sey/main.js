@@ -295,8 +295,8 @@ SH.board = t => {
   // counters: approved vs now
   const c = counts(t), same = c.n === 7 && c.unk === 0 && c.known === 19;
   counter(LX, PY + 160, 480, 'ONAYLI KAPSAM', 7, '19 puan', '#2e9e4f');
-  const ncol = same ? '#2e9e4f' : c.n > 9 ? '#e8463c' : '#f08a24', shake = !same && t < 48 && t - (T.adds.filter(a => t >= a).pop() || 0) < .4 ? Math.sin(t * 60) * 3 : 0;
-  push(); translate(shake, 0); counter(LX + 500, PY + 160, 492, 'ŞU AN' + (same && t > 60 ? '  ✓' : ''), c.n, `${c.known}${c.unk ? ' + ?' : ''} puan`, ncol); pop();
+  const ncol = same ? '#2e9e4f' : c.n > 9 ? '#e8463c' : '#f08a24', shake = !same && t < 40 && t - (T.adds.filter(a => t >= a).pop() || 0) < .4 ? Math.sin(t * 60) * 3 : 0;
+  push(); translate(shake, 0); counter(LX + 500, PY + 160, 492, 'ŞU AN' + (same && t > T.full ? '  ✓' : ''), c.n, `${c.known}${c.unk ? ' + ?' : ''} puan`, ncol); pop();
   // the sprint list
   const rows = rowsAt(t), y0 = PY + 300, RH = 44;
   text('SPRINT BACKLOG', LX + 4, y0 - 26, { font: '800 22px "Baloo 2"', fill: '#3a3550', align: 'left' });
@@ -322,7 +322,7 @@ SH.board = t => {
   });
   // right column
   const RX = 680, RW = 360;
-  if (t < 48) {
+  if (t < 40) {
     const u = ss(seg(t, T.chat, T.chat + .5));
     if (u < 1) {
       shape(rr(RX, y0 - 10, RW, 200, 16), { fill: '#ffffff', lw: 5 });
@@ -388,7 +388,7 @@ SH.board = t => {
       pop();
     }
   }
-  const P = people(t, { mira: { mood: t >= 48 ? 'happy' : 'neutral' } });
+  const P = people(t, { mira: { mood: t >= 40 ? 'happy' : 'neutral' } });
   thumbRow(t, P);
 };
 
@@ -567,7 +567,7 @@ function TEXTS(t) {
   if (name === 'board') {
     out.push({ id: 'counters', text: 'ONAYLI KAPSAM 7 madde 19 puan · ŞU AN', x0: 40, y0: 430, x1: 1040, y1: 530, pass: true });   // Mira and Orkun say the numbers
     out.push({ id: 'list', text: 'sprint backlog maddeleri', x0: 40, y0: 560, x1: 660, y1: 1080, pass: true });
-    if (t < 48 && t >= T.chat) out.push({ id: 'chat', text: 'Sohbet · Hikmet: küçük bir şey…', x0: 680, y0: 560, x1: 1040, y1: 1080, pass: true });   // Hikmet reads them aloud
+    if (t < 40 && t >= T.chat) out.push({ id: 'chat', text: 'Sohbet · Hikmet: küçük bir şey…', x0: 680, y0: 560, x1: 1040, y1: 1080, pass: true });   // Hikmet reads them aloud
     if (t >= T.cr + .2) out.push({ id: 'cr', text: "CHANGE REQUEST CR-014 Talep: Satış raporu Excel'e aktarılsın Etki Süre Maliyet Onay", x0: 210, y0: 630, x1: 870, y1: 1030, pass: true });   // Mira narrates the form
   }
   if (name === 'lesson') {
