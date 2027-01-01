@@ -23,6 +23,7 @@ Bu dosya, sohbete ara verip başka bir oturumda devam ederken kaldığımız yer
 | Pzt 21 Ara | 07 2 Yazılımcıya 40 Story (Sprint Planning; backlog ekranı, yapay zekâ, Kerem'in unutulan izni; 75,8 sn) · onaylandı · Instagram'da paylaşıldı (terminalden) | `telekom/07-kirk-story/` |
 | Cum 25 Ara | 08 Cuma 17:58 Deploy (canlıya çıkış toplantısı; feature flag, olası gelecek sahnesi, Kerem izinde; 84,6 sn; kapak 17,9. sn) · onaylandı · Instagram'da paylaşıldı (terminalden) | `telekom/08-cuma-deploy/` |
 | Sal 29 Ara | 09 Küçük Bir Şey (backlog refinement; scope creep, balon, hedef filtresi + al-ver, Product Backlog, Change Request CR-014; Terim #001'in sahnelenmiş hâli; 93,0 sn; kapak 37,0. sn) · onaylandı · Instagram'da paylaşıldı (terminalden) | `telekom/09-kucuk-bir-sey/` |
+| Cum 1 Oca | 10 %10'u %15 Yap (acil çağrı; hardcode, feature flag ile iş kuralı parametresi farkı, %150 olası gelecek, yetki/aralık/kayıt/test, her şey parametre değil; Terim #002'nin sahnelenmiş hâli; 100,5 sn; kapak 15,5. sn) · onay bekliyor | `telekom/10-yuzde-on-bes/` |
 
 Her klasörde şunlar var: `.mp4` (−14 LUFS), `kapak.jpg`, `subtitles_tr.srt` ve `yayin.md` (başlık, açıklama, etiketler, saat).
 

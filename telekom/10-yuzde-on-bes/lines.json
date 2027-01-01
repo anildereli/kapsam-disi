@@ -1,0 +1,373 @@
+[
+ {
+  "id": "m0",
+  "who": "MİRA",
+  "text": "Acil çağrıya hoş geldiniz. Hikmet, dinliyoruz.",
+  "say": "Acil çağrıya hoş geldiniz. Hikmet, dinliyoruz.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Acil çağrıya hoş geldiniz."
+   ],
+   [
+    1.76,
+    "Hikmet, dinliyoruz."
+   ]
+  ]
+ },
+ {
+  "id": "h1",
+  "who": "HİKMET",
+  "text": "Yukarıdan talimat geldi: yarın gece yarısı kampanyanın ikinci dalgası başlıyor. Sepet indirimi %10 değil, %15 olsun!",
+  "say": "Yukarıdan talimat geldi: yarın gece yarısı kampanyanın ikinci dalgası başlıyor. Sepet indirimi yüzde on değil, yüzde on beş olsun!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz",
+  "subs": [
+   [
+    0,
+    "Yukarıdan talimat geldi:"
+   ],
+   [
+    1.45,
+    "yarın gece yarısı kampanyanın ikinci dalgası başlıyor."
+   ],
+   [
+    4.32,
+    "Sepet indirimi %10 değil, %15 olsun!"
+   ]
+  ]
+ },
+ {
+  "id": "o1",
+  "who": "ORKUN",
+  "text": "Oran kodda sabit. Kod değişecek, test, deploy… En erken haftaya.",
+  "say": "Oran kodda sabit. Kod değişecek, test, diploy… En erken haftaya.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+14%",
+  "pitch": "-2Hz",
+  "subs": [
+   [
+    0,
+    "Oran kodda sabit."
+   ],
+   [
+    1.13,
+    "Kod değişecek, test, deploy…"
+   ],
+   [
+    3.14,
+    "En erken haftaya."
+   ]
+  ]
+ },
+ {
+  "id": "h2",
+  "who": "HİKMET",
+  "text": "Bir sayıyı değiştirmek bir hafta mı sürüyor?!",
+  "say": "Bir sayıyı değiştirmek bir hafta mı sürüyor?!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "o2",
+  "who": "ORKUN",
+  "text": "Durun! Geçen cuma feature flag yapmıştık. O da bir parametreydi!",
+  "say": "Durun! Geçen cuma fiçır fleg yapmıştık. O da bir parametreydi!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+14%",
+  "pitch": "-2Hz",
+  "subs": [
+   [
+    0,
+    "Durun!"
+   ],
+   [
+    0.52,
+    "Geçen cuma feature flag yapmıştık."
+   ],
+   [
+    2.51,
+    "O da bir parametreydi!"
+   ]
+  ]
+ },
+ {
+  "id": "m1",
+  "who": "MİRA",
+  "text": "Doğru yön, farklı araç. Feature flag bir özelliği açar ya da kapatır. Burada değişen şey bir iş kuralı: indirim oranı.",
+  "say": "Doğru yön, farklı araç. Fiçır fleg bir özelliği açar ya da kapatır. Burada değişen şey bir iş kuralı: indirim oranı.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Doğru yön, farklı araç."
+   ],
+   [
+    1.64,
+    "Feature flag bir özelliği açar ya da kapatır."
+   ],
+   [
+    4.13,
+    "Burada değişen şey bir iş kuralı: indirim oranı."
+   ]
+  ]
+ },
+ {
+  "id": "h3",
+  "who": "HİKMET",
+  "text": "O zaman bir kutu koyun, ben yazarım: 15!",
+  "say": "O zaman bir kutu koyun, ben yazarım: on beş!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "o3",
+  "who": "ORKUN",
+  "text": "Kim 150 yazdı?!",
+  "say": "Kim yüz elli yazdı?!",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+14%",
+  "pitch": "-2Hz"
+ },
+ {
+  "id": "h4",
+  "who": "HİKMET",
+  "text": "Sıfırı fazla basmışım…",
+  "say": "Sıfırı fazla basmışım…",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "m2",
+  "who": "MİRA",
+  "text": "İşte bu yüzden parametre de bir değişikliktir. Kim değiştirir, hangi aralıkta, kim onaylar, kayıt nerede? Bunlar gereksinime yazılır.",
+  "say": "İşte bu yüzden parametre de bir değişikliktir. Kim değiştirir, hangi aralıkta, kim onaylar, kayıt nerede? Bunlar gereksinime yazılır.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "İşte bu yüzden parametre de bir değişikliktir."
+   ],
+   [
+    2.5,
+    "Kim değiştirir, hangi aralıkta,"
+   ],
+   [
+    4.49,
+    "kim onaylar, kayıt nerede?"
+   ],
+   [
+    6.2,
+    "Bunlar gereksinime yazılır."
+   ]
+  ]
+ },
+ {
+  "id": "a1",
+  "who": "AYŞE",
+  "text": "Ben de sınırları test ederim: 0, 50 ve 51.",
+  "say": "Ben de sınırları test ederim: sıfır, elli ve elli bir.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+18%",
+  "pitch": "-20Hz",
+  "subs": [
+   [
+    0,
+    "Ben de sınırları test ederim:"
+   ],
+   [
+    1.89,
+    "0, 50 ve 51."
+   ]
+  ]
+ },
+ {
+  "id": "h5",
+  "who": "HİKMET",
+  "text": "Peki yarın ne olacak?",
+  "say": "Peki yarın ne olacak?",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz"
+ },
+ {
+  "id": "m3",
+  "who": "MİRA",
+  "text": "İki seçenek var. %10'la başlarız ya da bu akşam kodu değiştirip hedefli testle sabah deploy ederiz. Risk ortada, karar senin.",
+  "say": "İki seçenek var. Yüzde onla başlarız ya da bu akşam kodu değiştirip hedefli testle sabah diploy ederiz. Risk ortada, karar senin.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "İki seçenek var."
+   ],
+   [
+    1.07,
+    "%10'la başlarız ya da bu akşam kodu değiştirip"
+   ],
+   [
+    3.9,
+    "hedefli testle sabah deploy ederiz."
+   ],
+   [
+    5.68,
+    "Risk ortada, karar senin."
+   ]
+  ]
+ },
+ {
+  "id": "h6",
+  "who": "HİKMET",
+  "text": "%10'la başlayalım. Parametre hazır olunca %15'e geçeriz.",
+  "say": "Yüzde onla başlayalım. Parametre hazır olunca yüzde on beşe geçeriz.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz",
+  "subs": [
+   [
+    0,
+    "%10'la başlayalım."
+   ],
+   [
+    1.26,
+    "Parametre hazır olunca %15'e geçeriz."
+   ]
+  ]
+ },
+ {
+  "id": "o4",
+  "who": "ORKUN",
+  "text": "O zaman her şeyi parametre yapalım: renkler, yazılar, butonlar…",
+  "say": "O zaman her şeyi parametre yapalım: renkler, yazılar, butonlar…",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+14%",
+  "pitch": "-2Hz",
+  "subs": [
+   [
+    0,
+    "O zaman her şeyi parametre yapalım:"
+   ],
+   [
+    1.9,
+    "renkler, yazılar, butonlar…"
+   ]
+  ]
+ },
+ {
+  "id": "m4",
+  "who": "MİRA",
+  "text": "Hayır. Her şeyi parametre yapmak da hatadır. Yalnızca değişmesi beklenen iş kurallarını.",
+  "say": "Hayır. Her şeyi parametre yapmak da hatadır. Yalnızca değişmesi beklenen iş kurallarını.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Hayır."
+   ],
+   [
+    0.5,
+    "Her şeyi parametre yapmak da hatadır."
+   ],
+   [
+    2.73,
+    "Yalnızca değişmesi beklenen iş kurallarını."
+   ]
+  ]
+ },
+ {
+  "id": "h7",
+  "who": "HİKMET",
+  "text": "Anlaşıldı. Ama kutuya yine de 150 yazsaydım?",
+  "say": "Anlaşıldı. Ama kutuya yine de yüz elli yazsaydım?",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+16%",
+  "pitch": "+6Hz",
+  "subs": [
+   [
+    0,
+    "Anlaşıldı."
+   ],
+   [
+    0.72,
+    "Ama kutuya yine de 150 yazsaydım?"
+   ]
+  ]
+ },
+ {
+  "id": "a2",
+  "who": "AYŞE",
+  "text": "Sistem \"en fazla %50\" derdi.",
+  "say": "Sistem en fazla yüzde elli derdi.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+18%",
+  "pitch": "-20Hz"
+ },
+ {
+  "id": "o5",
+  "who": "ORKUN",
+  "text": "Kayıtta da adın yazardı.",
+  "say": "Kayıtta da adın yazardı.",
+  "voice": "tr-TR-AhmetNeural",
+  "rate": "+14%",
+  "pitch": "-2Hz"
+ },
+ {
+  "id": "m5",
+  "who": "MİRA",
+  "text": "Değişebilen iş kuralı koda gömülmez, parametre olarak tanımlanır. Ama parametre de bir değişikliktir: sınırı, yetkisi, kaydı ve testi gereksinime yazılır. Her şey değil, yalnızca değişmesi beklenen kurallar parametre olur.",
+  "say": "Değişebilen iş kuralı koda gömülmez, parametre olarak tanımlanır. Ama parametre de bir değişikliktir: sınırı, yetkisi, kaydı ve testi gereksinime yazılır. Her şey değil, yalnızca değişmesi beklenen kurallar parametre olur.",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz",
+  "subs": [
+   [
+    0,
+    "Değişebilen iş kuralı koda gömülmez,"
+   ],
+   [
+    2.06,
+    "parametre olarak tanımlanır."
+   ],
+   [
+    3.56,
+    "Ama parametre de bir değişikliktir:"
+   ],
+   [
+    5.4,
+    "sınırı, yetkisi, kaydı ve testi gereksinime yazılır."
+   ],
+   [
+    8.66,
+    "Her şey değil,"
+   ],
+   [
+    9.6,
+    "yalnızca değişmesi beklenen kurallar parametre olur."
+   ]
+  ]
+ },
+ {
+  "id": "m6",
+  "who": "MİRA",
+  "text": "Daha fazlası için takipte kalın!",
+  "say": "Daha fazlası için takipte kalın!",
+  "voice": "tr-TR-EmelNeural",
+  "rate": "+6%",
+  "pitch": "+4Hz"
+ }
+]
